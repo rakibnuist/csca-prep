@@ -93,9 +93,12 @@ export default async function SubjectSyllabusPage({
               </h1>
               <p className="lead mt-4 max-w-2xl">{record.blurbEn}</p>
               <div className="mt-5 flex flex-wrap gap-2">
-                <Pill>{record.questionCount} questions</Pill>
+                <Pill tone="red">{record.edition}</Pill>
+                <Pill>{record.questionCount} single-answer MCQs</Pill>
                 <Pill>{record.durationMin} minutes</Pill>
-                <Pill tone="jade">{record.practiceItems} practice items</Pill>
+                <Pill>{record.totalMarks} points</Pill>
+                <Pill>{record.language === "en+zh" ? "Chinese or English" : "Chinese only"}</Pill>
+                <Pill tone="jade">{record.practiceItems} curated items</Pill>
               </div>
             </div>
 
@@ -120,6 +123,40 @@ export default async function SubjectSyllabusPage({
       </section>
 
       <section className="shell py-12">
+        <div className="mb-10 grid grid-cols-1 gap-4 rounded-2xl border border-line bg-paper-deep/50 p-5 lg:grid-cols-[1.3fr_1fr]">
+          <div>
+            <p className="eyebrow">Examination purpose · {record.edition}</p>
+            <p className="mt-2 text-[13px] leading-relaxed text-ink-soft">{record.purposeEn}</p>
+            <p className="mt-1.5 text-[11.5px] leading-relaxed text-ink-faint">{record.purposeZh}</p>
+          </div>
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-2.5 border-t border-line pt-4 text-[12px] lg:border-t-0 lg:border-l lg:pt-0 lg:pl-5">
+            <div>
+              <dt className="text-[10.5px] tracking-[0.08em] text-ink-faint uppercase">Duration</dt>
+              <dd className="mt-0.5 font-medium text-ink">{record.durationMin} minutes</dd>
+            </div>
+            <div>
+              <dt className="text-[10.5px] tracking-[0.08em] text-ink-faint uppercase">Total score</dt>
+              <dd className="mt-0.5 font-medium text-ink">{record.totalMarks} points</dd>
+            </div>
+            <div>
+              <dt className="text-[10.5px] tracking-[0.08em] text-ink-faint uppercase">Question type</dt>
+              <dd className="mt-0.5 font-medium text-ink">Multiple choice (single)</dd>
+            </div>
+            <div>
+              <dt className="text-[10.5px] tracking-[0.08em] text-ink-faint uppercase">Questions · Modules</dt>
+              <dd className="mt-0.5 font-medium text-ink">
+                {record.questionCount} Q · {Object.keys(units).length} modules
+              </dd>
+            </div>
+            <div className="col-span-2">
+              <dt className="text-[10.5px] tracking-[0.08em] text-ink-faint uppercase">Language</dt>
+              <dd className="mt-0.5 font-medium text-ink">
+                {record.language === "en+zh" ? "Chinese or English" : "Chinese only"}
+              </dd>
+            </div>
+          </dl>
+        </div>
+
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_260px]">
           <div className="min-w-0 space-y-10">
             {Object.entries(units).map(([unit, unitTopics]) => {

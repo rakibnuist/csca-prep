@@ -472,7 +472,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C1.1",
     subjectCode: "CHEM",
-    unitEn: "Basic Concepts and Calculations",
+    unitEn: "Basic Chemical Concepts and Calculations",
     titleEn: "Substances and classification",
     titleZh: "物质及其分类",
     summary:
@@ -497,7 +497,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C1.2",
     subjectCode: "CHEM",
-    unitEn: "Basic Concepts and Calculations",
+    unitEn: "Basic Chemical Concepts and Calculations",
     titleEn: "Chemical language and equations",
     titleZh: "化学用语与方程式",
     summary:
@@ -522,7 +522,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C1.3",
     subjectCode: "CHEM",
-    unitEn: "Basic Concepts and Calculations",
+    unitEn: "Basic Chemical Concepts and Calculations",
     titleEn: "Solution concentration and pH",
     titleZh: "溶液浓度与pH",
     summary:
@@ -548,7 +548,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C1.4",
     subjectCode: "CHEM",
-    unitEn: "Basic Concepts and Calculations",
+    unitEn: "Basic Chemical Concepts and Calculations",
     titleEn: "Amount of substance",
     titleZh: "物质的量计算",
     summary:
@@ -573,7 +573,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C1.5",
     subjectCode: "CHEM",
-    unitEn: "Basic Concepts and Calculations",
+    unitEn: "Basic Chemical Concepts and Calculations",
     titleEn: "Ideal gas law applications",
     titleZh: "理想气体定律的应用",
     summary:
@@ -598,7 +598,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C2.1",
     subjectCode: "CHEM",
-    unitEn: "Substance Properties and Reactions",
+    unitEn: "Properties and Reactions of Substances",
     titleEn: "Inorganic substances",
     titleZh: "无机物性质",
     summary:
@@ -623,7 +623,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C2.2",
     subjectCode: "CHEM",
-    unitEn: "Substance Properties and Reactions",
+    unitEn: "Properties and Reactions of Substances",
     titleEn: "Organic compounds",
     titleZh: "有机化合物",
     summary:
@@ -648,7 +648,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C2.3",
     subjectCode: "CHEM",
-    unitEn: "Substance Properties and Reactions",
+    unitEn: "Properties and Reactions of Substances",
     titleEn: "Oxidation–reduction reactions",
     titleZh: "氧化还原反应",
     summary:
@@ -673,7 +673,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C2.4",
     subjectCode: "CHEM",
-    unitEn: "Substance Properties and Reactions",
+    unitEn: "Properties and Reactions of Substances",
     titleEn: "Ionic reactions and ion identification",
     titleZh: "离子反应与离子检验",
     summary:
@@ -801,7 +801,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C4.1",
     subjectCode: "CHEM",
-    unitEn: "Chemistry Experiments and Applications",
+    unitEn: "Chemical Experiments and Applications",
     titleEn: "Laboratory safety and instruments",
     titleZh: "实验安全与仪器操作",
     summary:
@@ -826,7 +826,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C4.2",
     subjectCode: "CHEM",
-    unitEn: "Chemistry Experiments and Applications",
+    unitEn: "Chemical Experiments and Applications",
     titleEn: "Gas preparation and identification",
     titleZh: "常见气体制备与检验",
     summary:
@@ -851,7 +851,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C4.3",
     subjectCode: "CHEM",
-    unitEn: "Chemistry Experiments and Applications",
+    unitEn: "Chemical Experiments and Applications",
     titleEn: "Separation and purification",
     titleZh: "物质的分离与提纯",
     summary:
@@ -876,7 +876,7 @@ export const EXTRA_CONCEPTS: Concept[] = [
   {
     topicCode: "C4.4",
     subjectCode: "CHEM",
-    unitEn: "Chemistry Experiments and Applications",
+    unitEn: "Chemical Experiments and Applications",
     titleEn: "Industrial chemical processes",
     titleZh: "化工流程分析",
     summary:

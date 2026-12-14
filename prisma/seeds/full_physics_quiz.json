@@ -201,7 +201,7 @@
       "50%",
       "0%",
       "25%",
-      "25%"
+      "12.5%"
     ],
     "correct_answer": "25%",
     "explanation": "40 years is 2 half-lives. Remaining = 100% / 2^2 = 25%.",
@@ -839,7 +839,7 @@
     "question": "An object is dropped from a height and hits the ground with a speed of 27 m/s. Assuming g = 10 m/s², from what height was it dropped?",
     "options": [
       "36.45 m",
-      "31.450000000000003 m",
+      "31.45 m",
       "72.9 m",
       "41.45 m"
     ],
@@ -1097,7 +1097,7 @@
       "25%",
       "50%",
       "0%",
-      "50%"
+      "12.5%"
     ],
     "correct_answer": "50%",
     "explanation": "9 years is 1 half-lives. Remaining = 100% / 2^1 = 50%.",
@@ -1111,7 +1111,7 @@
     "question": "A radioactive isotope has a half-life of 13 years. What percentage of the sample remains after 26 years?",
     "options": [
       "25%",
-      "25%",
+      "12.5%",
       "0%",
       "50%"
     ],
@@ -1353,7 +1353,7 @@
       "50%",
       "0%",
       "25%",
-      "25%"
+      "12.5%"
     ],
     "correct_answer": "25%",
     "explanation": "20 years is 2 half-lives. Remaining = 100% / 2^2 = 25%.",
@@ -2056,7 +2056,7 @@
     "options": [
       "0%",
       "50%",
-      "50%",
+      "12.5%",
       "25%"
     ],
     "correct_answer": "50%",
@@ -3481,7 +3481,7 @@
       "50%",
       "0%",
       "25%",
-      "50%"
+      "12.5%"
     ],
     "correct_answer": "50%",
     "explanation": "6 years is 1 half-lives. Remaining = 100% / 2^1 = 50%.",
@@ -4104,7 +4104,7 @@
     "options": [
       "4.0 Ω",
       "12 Ω",
-      "4 Ω",
+      "9 Ω",
       "8 Ω"
     ],
     "correct_answer": "8 Ω",
@@ -4185,7 +4185,7 @@
       "1279 J",
       "2558 J",
       "1379 J",
-      "1279 J"
+      "1179 J"
     ],
     "correct_answer": "1279 J",
     "explanation": "Work = Efficiency × Heat_in = 0.5 × 2558 = 1279 J.",
@@ -4393,7 +4393,7 @@
       "50%",
       "25%",
       "0%",
-      "50%"
+      "12.5%"
     ],
     "correct_answer": "50%",
     "explanation": "16 years is 1 half-lives. Remaining = 100% / 2^1 = 50%.",
@@ -4937,7 +4937,7 @@
       "50%",
       "0%",
       "25%",
-      "25%"
+      "12.5%"
     ],
     "correct_answer": "25%",
     "explanation": "34 years is 2 half-lives. Remaining = 100% / 2^2 = 25%.",
@@ -5096,7 +5096,7 @@
     "options": [
       "43.0 N·s",
       "86.0 N·s",
-      "43.0 N·s",
+      "48.0 N·s",
       "44.0 N·s"
     ],
     "correct_answer": "43.0 N·s",
@@ -5320,7 +5320,7 @@
     "options": [
       "0%",
       "25%",
-      "25%",
+      "12.5%",
       "50%"
     ],
     "correct_answer": "25%",
@@ -5705,7 +5705,7 @@
       "25%",
       "50%",
       "0%",
-      "25%"
+      "12.5%"
     ],
     "correct_answer": "25%",
     "explanation": "4 years is 2 half-lives. Remaining = 100% / 2^2 = 25%.",
@@ -5720,7 +5720,7 @@
     "options": [
       "50%",
       "0%",
-      "50%",
+      "12.5%",
       "25%"
     ],
     "correct_answer": "50%",
@@ -5832,7 +5832,7 @@
     "options": [
       "90°",
       "45°",
-      "45°",
+      "15°",
       "0°"
     ],
     "correct_answer": "45°",
@@ -6345,7 +6345,7 @@
       "21.0 N·s",
       "40.0 N·s",
       "20.0 N·s",
-      "20.0 N·s"
+      "19.0 N·s"
     ],
     "correct_answer": "20.0 N·s",
     "explanation": "Impulse J = FΔt = 20 × 1 = 20.0 N·s.",
@@ -6440,7 +6440,7 @@
     "options": [
       "4.0 Ω",
       "12 Ω",
-      "4 Ω",
+      "9 Ω",
       "8 Ω"
     ],
     "correct_answer": "8 Ω",
@@ -6456,7 +6456,7 @@
     "options": [
       "6 Ω",
       "12 Ω",
-      "6.0 Ω",
+      "13 Ω",
       "27 Ω"
     ],
     "correct_answer": "12 Ω",
@@ -6649,7 +6649,7 @@
       "25%",
       "0%",
       "50%",
-      "25%"
+      "12.5%"
     ],
     "correct_answer": "25%",
     "explanation": "10 years is 2 half-lives. Remaining = 100% / 2^2 = 25%.",
@@ -6729,7 +6729,7 @@
       "25%",
       "50%",
       "0%",
-      "50%"
+      "12.5%"
     ],
     "correct_answer": "50%",
     "explanation": "14 years is 1 half-lives. Remaining = 100% / 2^1 = 50%.",
@@ -8073,7 +8073,7 @@
       "0°",
       "30°",
       "60°",
-      "60°"
+      "15°"
     ],
     "correct_answer": "30°",
     "explanation": "Law of Reflection: Angle of incidence equals angle of reflection.",
@@ -8136,7 +8136,7 @@
     "options": [
       "25%",
       "50%",
-      "50%",
+      "12.5%",
       "0%"
     ],
     "correct_answer": "50%",
@@ -8887,7 +8887,7 @@
     "question": "A radioactive isotope has a half-life of 7 years. What percentage of the sample remains after 7 years?",
     "options": [
       "50%",
-      "50%",
+      "12.5%",
       "0%",
       "25%"
     ],
@@ -8968,7 +8968,7 @@
     "options": [
       "0%",
       "25%",
-      "25%",
+      "12.5%",
       "50%"
     ],
     "correct_answer": "25%",
@@ -9128,7 +9128,7 @@
     "options": [
       "50%",
       "25%",
-      "50%",
+      "12.5%",
       "0%"
     ],
     "correct_answer": "50%",
@@ -9193,7 +9193,7 @@
       "4 Ω",
       "0 Ω",
       "2.0 Ω",
-      "4 Ω"
+      "5 Ω"
     ],
     "correct_answer": "4 Ω",
     "explanation": "Series Resistors: R_eq = R1 + R2 = 2 + 2 = 4 Ω.",
@@ -10648,7 +10648,7 @@
     "options": [
       "33.8 m",
       "67.6 m",
-      "28.799999999999997 m",
+      "28.8 m",
       "38.8 m"
     ],
     "correct_answer": "33.8 m",
@@ -10889,7 +10889,7 @@
       "25%",
       "50%",
       "0%",
-      "50%"
+      "12.5%"
     ],
     "correct_answer": "50%",
     "explanation": "12 years is 1 half-lives. Remaining = 100% / 2^1 = 50%.",
@@ -11497,7 +11497,7 @@
       "0%",
       "25%",
       "50%",
-      "50%"
+      "12.5%"
     ],
     "correct_answer": "50%",
     "explanation": "13 years is 1 half-lives. Remaining = 100% / 2^1 = 50%.",

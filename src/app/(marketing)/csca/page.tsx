@@ -365,10 +365,13 @@ export default function CscaGuidePage() {
               with the answers.
             </p>
             <p>
-              From 2026 there are six sittings a year: <strong>January, March, April, June, November
-              and December</strong>. Each sitting runs across two days and covers all five papers.
-              Because every session starts at the same moment worldwide, December, April and June suit
-              Asia-Pacific candidates, while January and March suit Europe, Africa and the Americas.
+              From November 2026 there are six published sittings across the 2026–27 cycle:{" "}
+              <strong>November, December, January, March, April and June</strong>. Each sitting runs
+              across two days, with home-based online exams and physical test centres running
+              simultaneously under identical content, duration and scoring standards. November,
+              January, March and April start at <strong>14:00 Beijing Time (UTC+8)</strong>{" "}
+              (daytime across Asia, Europe and Africa), while December and June start at{" "}
+              <strong>08:00 Beijing Time</strong> (morning in Asia-Pacific, evening in the Americas).
             </p>
 
             <div className="not-prose my-6 grid grid-cols-1 gap-3 sm:grid-cols-2">

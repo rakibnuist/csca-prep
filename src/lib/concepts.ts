@@ -304,7 +304,7 @@ export const CONCEPTS: Concept[] = [
     topicCode: "M3.4",
     subjectCode: "MATH",
     unitEn: "Geometry and Algebra",
-    titleEn: "Spatial geometry",
+    titleEn: "Solid geometry",
     titleZh: "立体几何",
     summary:
       "Three-dimensional geometry: lines and planes in space, volumes and surface areas, and angles between lines and planes.",

@@ -247,8 +247,8 @@
     "question": "Calculate the value of $$ \\log_{5} 625 $$",
     "options": [
       "5",
-      "5",
       "3",
+      "6",
       "4"
     ],
     "correct_answer": "4",
@@ -264,8 +264,8 @@
     "options": [
       "4",
       "3",
-      "3",
-      "5"
+      "5",
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 3^4 = 81 $$",
@@ -296,8 +296,8 @@
     "options": [
       "14",
       "16",
-      "14",
-      "12"
+      "12",
+      "18"
     ],
     "correct_answer": "14",
     "explanation": "$$ a_n = a_1 + (n-1)d = 2 + 6(2) = 14 $$",
@@ -329,7 +329,7 @@
       "5",
       "4",
       "3",
-      "3"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 3^4 = 81 $$",
@@ -361,7 +361,7 @@
       "12",
       "14",
       "10",
-      "12"
+      "16"
     ],
     "correct_answer": "12",
     "explanation": "$$ a_n = a_1 + (n-1)d = 2 + 5(2) = 12 $$",
@@ -455,12 +455,12 @@
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
       "4",
-      "4.47",
-      "6",
-      "10"
+      "3.0",
+      "5",
+      "9"
     ],
-    "correct_answer": "4.47",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
+    "correct_answer": "3.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
     "difficulty": "Medium"
   },
   {
@@ -711,7 +711,7 @@
     "question": "Calculate the mean of the data set: $\\{ 15, 10, 6, 1, 12 \\}$",
     "options": [
       "9.8",
-      "7.800000000000001",
+      "7.8",
       "15",
       "8.8"
     ],
@@ -726,13 +726,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
+      "5",
       "2",
-      "5.66",
-      "8"
+      "4.58",
+      "7"
     ],
-    "correct_answer": "5.66",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 4 = 32 $$",
+    "correct_answer": "4.58",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 4 = 21 $$",
     "difficulty": "Medium"
   },
   {
@@ -756,15 +756,15 @@
     "set_id": 1,
     "set_name": "Set 1",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4",
-      "3.0",
-      "5",
-      "9"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -788,7 +788,7 @@
     "set_id": 2,
     "set_name": "Set 2",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{36} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
       "7",
       "3.61",
@@ -936,8 +936,8 @@
     "options": [
       "4",
       "5",
-      "5",
-      "3"
+      "3",
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -969,7 +969,7 @@
       "4",
       "2",
       "3",
-      "3"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 3^3 = 27 $$",
@@ -999,9 +999,9 @@
     "question": "Calculate the value of $$ \\log_{2} 8 $$",
     "options": [
       "2",
-      "2",
+      "4",
       "3",
-      "4"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 2^3 = 8 $$",
@@ -1110,13 +1110,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "7",
-      "5",
+      "6",
+      "4",
       "2",
-      "4.58"
+      "3.46"
     ],
-    "correct_answer": "4.58",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 4 = 21 $$",
+    "correct_answer": "3.46",
+    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
     "difficulty": "Medium"
   },
   {
@@ -1622,13 +1622,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5.74",
+      "4.47",
       "4",
-      "7",
-      "11"
+      "6",
+      "10"
     ],
-    "correct_answer": "5.74",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 16 = 33 $$",
+    "correct_answer": "4.47",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
     "difficulty": "Medium"
   },
   {
@@ -1928,7 +1928,7 @@
     "options": [
       "9.2",
       "8.2",
-      "7.199999999999999",
+      "7.2",
       "1"
     ],
     "correct_answer": "8.2",
@@ -1942,13 +1942,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5",
-      "4.58",
+      "6",
+      "4",
       "2",
-      "7"
+      "3.46"
     ],
-    "correct_answer": "4.58",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 4 = 21 $$",
+    "correct_answer": "3.46",
+    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
     "difficulty": "Medium"
   },
   {
@@ -1993,7 +1993,7 @@
       "2",
       "1",
       "3",
-      "3"
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 3^2 = 9 $$",
@@ -2023,12 +2023,12 @@
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
       "3",
-      "10",
-      "7",
-      "6.32"
+      "9",
+      "6",
+      "5.2"
     ],
-    "correct_answer": "6.32",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
+    "correct_answer": "5.2",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 9 = 27 $$",
     "difficulty": "Medium"
   },
   {
@@ -2057,7 +2057,7 @@
       "30",
       "28",
       "26",
-      "28"
+      "32"
     ],
     "correct_answer": "28",
     "explanation": "$$ a_n = a_1 + (n-1)d = 2 + 13(2) = 28 $$",
@@ -2264,7 +2264,7 @@
     "options": [
       "8",
       "9.2",
-      "7.199999999999999",
+      "7.2",
       "8.2"
     ],
     "correct_answer": "8.2",
@@ -2313,7 +2313,7 @@
       "4",
       "2",
       "3",
-      "2"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 2^3 = 8 $$",
@@ -2422,13 +2422,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{25} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4.9",
-      "12",
+      "3.32",
+      "11",
       "5",
-      "7"
+      "6"
     ],
-    "correct_answer": "4.9",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 25 = 24 $$",
+    "correct_answer": "3.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 25 = 11 $$",
     "difficulty": "Medium"
   },
   {
@@ -2678,13 +2678,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4.47",
       "4",
-      "6",
-      "10"
+      "3.0",
+      "5",
+      "9"
     ],
-    "correct_answer": "4.47",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
+    "correct_answer": "3.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
     "difficulty": "Medium"
   },
   {
@@ -2712,8 +2712,8 @@
     "options": [
       "3",
       "2",
-      "2",
-      "1"
+      "1",
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 2^2 = 4 $$",
@@ -2905,7 +2905,7 @@
       "4",
       "5",
       "3",
-      "5"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -3256,8 +3256,8 @@
     "options": [
       "4",
       "3",
-      "3",
-      "2"
+      "2",
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 3^3 = 27 $$",
@@ -3268,11 +3268,11 @@
     "set_id": 5,
     "set_name": "Set 5",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{36} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
-      "3.61",
       "7",
+      "3.61",
+      "6",
       "13"
     ],
     "correct_answer": "3.61",
@@ -3353,7 +3353,7 @@
       "1",
       "3",
       "2",
-      "3"
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 3^2 = 9 $$",
@@ -3433,7 +3433,7 @@
       "3",
       "5",
       "4",
-      "5"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -3545,7 +3545,7 @@
       "3",
       "4",
       "5",
-      "5"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -3558,13 +3558,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
-      "10",
       "4",
-      "4.47"
+      "3.0",
+      "5",
+      "9"
     ],
-    "correct_answer": "4.47",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
+    "correct_answer": "3.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
     "difficulty": "Medium"
   },
   {
@@ -3641,7 +3641,7 @@
       "29",
       "24",
       "34",
-      "24"
+      "31"
     ],
     "correct_answer": "29",
     "explanation": "$$ a_n = a_1 + (n-1)d = 4 + 5(5) = 29 $$",
@@ -3783,12 +3783,12 @@
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
     "options": [
       "3",
-      "5",
-      "4.0",
-      "8"
+      "4",
+      "2.65",
+      "7"
     ],
-    "correct_answer": "4.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 9 = 16 $$",
+    "correct_answer": "2.65",
+    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 9 = 7 $$",
     "difficulty": "Medium"
   },
   {
@@ -3796,15 +3796,15 @@
     "set_id": 5,
     "set_name": "Set 5",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "2.65",
+      "6.32",
       "3",
-      "4",
-      "7"
+      "7",
+      "10"
     ],
-    "correct_answer": "2.65",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 9 = 7 $$",
+    "correct_answer": "6.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
     "difficulty": "Medium"
   },
   {
@@ -3974,13 +3974,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
-      "10",
-      "4.47",
-      "4"
+      "4",
+      "3.0",
+      "5",
+      "9"
     ],
-    "correct_answer": "4.47",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
+    "correct_answer": "3.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
     "difficulty": "Medium"
   },
   {
@@ -4345,7 +4345,7 @@
       "4",
       "2",
       "3",
-      "3"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 3^3 = 27 $$",
@@ -4441,7 +4441,7 @@
       "2",
       "4",
       "3",
-      "2"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 2^3 = 8 $$",
@@ -4457,7 +4457,7 @@
       "4",
       "2",
       "3",
-      "2"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 2^3 = 8 $$",
@@ -4518,13 +4518,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
-      "3.46",
+      "5",
+      "2.24",
       "2",
-      "4"
+      "3"
     ],
-    "correct_answer": "3.46",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
+    "correct_answer": "2.24",
+    "explanation": "$$ c^2 = a^2 - b^2 = 9 - 4 = 5 $$",
     "difficulty": "Medium"
   },
   {
@@ -4537,7 +4537,7 @@
       "5",
       "3",
       "4",
-      "5"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -4566,13 +4566,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{25} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4.9",
-      "12",
+      "3.32",
+      "11",
       "5",
-      "7"
+      "6"
     ],
-    "correct_answer": "4.9",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 25 = 24 $$",
+    "correct_answer": "3.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 25 = 11 $$",
     "difficulty": "Medium"
   },
   {
@@ -4644,15 +4644,15 @@
     "set_id": 7,
     "set_name": "Set 7",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "9",
-      "4",
-      "5",
-      "3.0"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -4996,15 +4996,15 @@
     "set_id": 7,
     "set_name": "Set 7",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "9",
-      "3.0",
-      "5",
-      "4"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -5192,8 +5192,8 @@
     "options": [
       "2",
       "3",
-      "3",
-      "1"
+      "1",
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 3^2 = 9 $$",
@@ -5208,7 +5208,7 @@
     "options": [
       "5",
       "3",
-      "3",
+      "6",
       "4"
     ],
     "correct_answer": "4",
@@ -5318,13 +5318,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
+      "5",
+      "2.24",
       "2",
-      "3.46",
-      "4"
+      "3"
     ],
-    "correct_answer": "3.46",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
+    "correct_answer": "2.24",
+    "explanation": "$$ c^2 = a^2 - b^2 = 9 - 4 = 5 $$",
     "difficulty": "Medium"
   },
   {
@@ -5526,13 +5526,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "7",
       "3",
-      "6.32",
-      "10"
+      "9",
+      "6",
+      "5.2"
     ],
-    "correct_answer": "6.32",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
+    "correct_answer": "5.2",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 9 = 27 $$",
     "difficulty": "Medium"
   },
   {
@@ -5638,13 +5638,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5",
+      "6",
+      "4",
       "2",
-      "4.58",
-      "7"
+      "3.46"
     ],
-    "correct_answer": "4.58",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 4 = 21 $$",
+    "correct_answer": "3.46",
+    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
     "difficulty": "Medium"
   },
   {
@@ -5780,15 +5780,15 @@
     "set_id": 8,
     "set_name": "Set 8",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
+      "6.32",
       "3",
       "7",
-      "4",
-      "2.65"
+      "10"
     ],
-    "correct_answer": "2.65",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 9 = 7 $$",
+    "correct_answer": "6.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
     "difficulty": "Medium"
   },
   {
@@ -5832,7 +5832,7 @@
     "options": [
       "9.0",
       "11.0",
-      "10",
+      "12.0",
       "10.0"
     ],
     "correct_answer": "10.0",
@@ -5880,8 +5880,8 @@
     "options": [
       "4",
       "5",
-      "5",
-      "3"
+      "3",
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -5913,7 +5913,7 @@
       "3",
       "5",
       "4",
-      "5"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -6086,13 +6086,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
-      "8",
+      "5",
       "2",
-      "5.66"
+      "4.58",
+      "7"
     ],
-    "correct_answer": "5.66",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 4 = 32 $$",
+    "correct_answer": "4.58",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 4 = 21 $$",
     "difficulty": "Medium"
   },
   {
@@ -6294,13 +6294,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "11",
-      "5.74",
+      "4.47",
       "4",
-      "7"
+      "6",
+      "10"
     ],
-    "correct_answer": "5.74",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 16 = 33 $$",
+    "correct_answer": "4.47",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
     "difficulty": "Medium"
   },
   {
@@ -6375,8 +6375,8 @@
     "question": "Calculate the value of $$ \\log_{2} 8 $$",
     "options": [
       "2",
-      "2",
       "4",
+      "5",
       "3"
     ],
     "correct_answer": "3",
@@ -6585,7 +6585,7 @@
       "24",
       "32",
       "28",
-      "28"
+      "30"
     ],
     "correct_answer": "28",
     "explanation": "$$ a_n = a_1 + (n-1)d = 4 + 6(4) = 28 $$",
@@ -6649,7 +6649,7 @@
       "1",
       "3",
       "2",
-      "3"
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 3^2 = 9 $$",
@@ -6857,7 +6857,7 @@
       "2",
       "4",
       "3",
-      "3"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 3^3 = 27 $$",
@@ -6934,13 +6934,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
+      "5",
+      "2.24",
       "2",
-      "4",
-      "3.46",
-      "6"
+      "3"
     ],
-    "correct_answer": "3.46",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
+    "correct_answer": "2.24",
+    "explanation": "$$ c^2 = a^2 - b^2 = 9 - 4 = 5 $$",
     "difficulty": "Medium"
   },
   {
@@ -7272,7 +7272,7 @@
     "options": [
       "1",
       "3",
-      "3",
+      "4",
       "2"
     ],
     "correct_answer": "2",
@@ -7286,13 +7286,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "7",
+      "4.47",
       "4",
-      "5.74",
-      "11"
+      "6",
+      "10"
     ],
-    "correct_answer": "5.74",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 16 = 33 $$",
+    "correct_answer": "4.47",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
     "difficulty": "Medium"
   },
   {
@@ -7396,15 +7396,15 @@
     "set_id": 10,
     "set_name": "Set 10",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4",
+      "6.32",
       "3",
       "7",
-      "2.65"
+      "10"
     ],
-    "correct_answer": "2.65",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 9 = 7 $$",
+    "correct_answer": "6.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
     "difficulty": "Medium"
   },
   {
@@ -7449,7 +7449,7 @@
       "3",
       "4",
       "5",
-      "3"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 3^4 = 81 $$",
@@ -7620,12 +7620,12 @@
     "set_id": 10,
     "set_name": "Set 10",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{36} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "3.61",
-      "13",
       "7",
-      "6"
+      "3.61",
+      "6",
+      "13"
     ],
     "correct_answer": "3.61",
     "explanation": "$$ c^2 = a^2 - b^2 = 49 - 36 = 13 $$",
@@ -7673,7 +7673,7 @@
       "75",
       "80",
       "70",
-      "75"
+      "77"
     ],
     "correct_answer": "75",
     "explanation": "$$ a_n = a_1 + (n-1)d = 5 + 14(5) = 75 $$",
@@ -7750,13 +7750,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "9",
-      "7",
-      "6.71",
+      "8",
+      "6",
+      "5.66",
       "2"
     ],
-    "correct_answer": "6.71",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 4 = 45 $$",
+    "correct_answer": "5.66",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 4 = 32 $$",
     "difficulty": "Medium"
   },
   {
@@ -7878,13 +7878,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{25} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "12",
-      "4.9",
+      "3.32",
+      "11",
       "5",
-      "7"
+      "6"
     ],
-    "correct_answer": "4.9",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 25 = 24 $$",
+    "correct_answer": "3.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 25 = 11 $$",
     "difficulty": "Medium"
   },
   {
@@ -7961,7 +7961,7 @@
       "3",
       "5",
       "4",
-      "5"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 5^4 = 625 $$",
@@ -8121,7 +8121,7 @@
       "3",
       "4",
       "5",
-      "3"
+      "6"
     ],
     "correct_answer": "4",
     "explanation": "$$ 3^4 = 81 $$",
@@ -8281,7 +8281,7 @@
       "30",
       "24",
       "27",
-      "27"
+      "29"
     ],
     "correct_answer": "27",
     "explanation": "$$ a_n = a_1 + (n-1)d = 3 + 8(3) = 27 $$",
@@ -8392,8 +8392,8 @@
     "options": [
       "10.0",
       "11.0",
-      "10",
-      "9.0"
+      "9.0",
+      "12.0"
     ],
     "correct_answer": "10.0",
     "explanation": "The mean is the sum divided by the count.",
@@ -8424,8 +8424,8 @@
     "options": [
       "2",
       "3",
-      "3",
-      "1"
+      "1",
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 3^2 = 9 $$",
@@ -8550,13 +8550,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6",
+      "5",
+      "2.24",
       "2",
-      "3.46",
-      "4"
+      "3"
     ],
-    "correct_answer": "3.46",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 4 = 12 $$",
+    "correct_answer": "2.24",
+    "explanation": "$$ c^2 = a^2 - b^2 = 9 - 4 = 5 $$",
     "difficulty": "Medium"
   },
   {
@@ -8567,8 +8567,8 @@
     "question": "Calculate the value of $$ \\log_{3} 9 $$",
     "options": [
       "3",
-      "3",
       "1",
+      "4",
       "2"
     ],
     "correct_answer": "2",
@@ -8678,13 +8678,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
+      "4.47",
       "4",
-      "11",
-      "5.74",
-      "7"
+      "6",
+      "10"
     ],
-    "correct_answer": "5.74",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 16 = 33 $$",
+    "correct_answer": "4.47",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
     "difficulty": "Medium"
   },
   {
@@ -8774,13 +8774,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5.74",
-      "11",
+      "4.47",
       "4",
-      "7"
+      "6",
+      "10"
     ],
-    "correct_answer": "5.74",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 16 = 33 $$",
+    "correct_answer": "4.47",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
     "difficulty": "Medium"
   },
   {
@@ -8793,7 +8793,7 @@
       "4",
       "2",
       "3",
-      "2"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 2^3 = 8 $$",
@@ -8884,15 +8884,15 @@
     "set_id": 12,
     "set_name": "Set 12",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4",
-      "3.0",
-      "9",
-      "5"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -8969,7 +8969,7 @@
       "4",
       "2",
       "3",
-      "2"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 2^3 = 8 $$",
@@ -9271,8 +9271,8 @@
     "question": "Calculate the value of $$ \\log_{2} 8 $$",
     "options": [
       "2",
-      "2",
       "4",
+      "5",
       "3"
     ],
     "correct_answer": "3",
@@ -9494,13 +9494,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{25} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "12",
-      "7",
+      "3.32",
+      "11",
       "5",
-      "4.9"
+      "6"
     ],
-    "correct_answer": "4.9",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 25 = 24 $$",
+    "correct_answer": "3.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 25 = 11 $$",
     "difficulty": "Medium"
   },
   {
@@ -9556,15 +9556,15 @@
     "set_id": 13,
     "set_name": "Set 13",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "9",
-      "4",
-      "5",
-      "3.0"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -9670,13 +9670,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5.66",
+      "5",
       "2",
-      "6",
-      "8"
+      "4.58",
+      "7"
     ],
-    "correct_answer": "5.66",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 4 = 32 $$",
+    "correct_answer": "4.58",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 4 = 21 $$",
     "difficulty": "Medium"
   },
   {
@@ -9814,13 +9814,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{25} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "10",
       "4",
-      "6",
-      "4.47"
+      "3.0",
+      "5",
+      "9"
     ],
-    "correct_answer": "4.47",
-    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
+    "correct_answer": "3.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
     "difficulty": "Medium"
   },
   {
@@ -10264,8 +10264,8 @@
     "options": [
       "1",
       "2",
-      "2",
-      "3"
+      "3",
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 2^2 = 4 $$",
@@ -10313,7 +10313,7 @@
       "18",
       "12",
       "15",
-      "15"
+      "17"
     ],
     "correct_answer": "15",
     "explanation": "$$ a_n = a_1 + (n-1)d = 3 + 4(3) = 15 $$",
@@ -10388,15 +10388,15 @@
     "set_id": 14,
     "set_name": "Set 14",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5",
-      "9",
-      "3.0",
-      "4"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -10425,7 +10425,7 @@
       "2",
       "4",
       "3",
-      "3"
+      "5"
     ],
     "correct_answer": "3",
     "explanation": "$$ 3^3 = 27 $$",
@@ -10587,8 +10587,8 @@
       "2",
       "3"
     ],
-    "correct_answer": "2",
-    "explanation": "$$ 10^2 = 1000 $$",
+    "correct_answer": "3",
+    "explanation": "$$ 10^3 = 1000 $$",
     "difficulty": "Medium"
   },
   {
@@ -10779,8 +10779,8 @@
       "3",
       "2"
     ],
-    "correct_answer": "2",
-    "explanation": "$$ 10^2 = 1000 $$",
+    "correct_answer": "3",
+    "explanation": "$$ 10^3 = 1000 $$",
     "difficulty": "Medium"
   },
   {
@@ -10827,8 +10827,8 @@
       "3",
       "1"
     ],
-    "correct_answer": "2",
-    "explanation": "$$ 10^2 = 1000 $$",
+    "correct_answer": "3",
+    "explanation": "$$ 10^3 = 1000 $$",
     "difficulty": "Medium"
   },
   {
@@ -10854,13 +10854,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "10",
       "3",
-      "7",
-      "6.32"
+      "9",
+      "6",
+      "5.2"
     ],
-    "correct_answer": "6.32",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
+    "correct_answer": "5.2",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 9 = 27 $$",
     "difficulty": "Medium"
   },
   {
@@ -10980,15 +10980,15 @@
     "set_id": 15,
     "set_name": "Set 15",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{16} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{100} + \\frac{y^2}{64} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "4",
-      "5",
-      "9",
-      "3.0"
+      "8",
+      "6.0",
+      "10",
+      "36"
     ],
-    "correct_answer": "3.0",
-    "explanation": "$$ c^2 = a^2 - b^2 = 25 - 16 = 9 $$",
+    "correct_answer": "6.0",
+    "explanation": "$$ c^2 = a^2 - b^2 = 100 - 64 = 36 $$",
     "difficulty": "Medium"
   },
   {
@@ -11081,7 +11081,7 @@
       "3",
       "2",
       "1",
-      "2"
+      "4"
     ],
     "correct_answer": "2",
     "explanation": "$$ 2^2 = 4 $$",
@@ -11110,13 +11110,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{4} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "6.71",
-      "7",
-      "2",
-      "9"
+      "8",
+      "6",
+      "5.66",
+      "2"
     ],
-    "correct_answer": "6.71",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 4 = 45 $$",
+    "correct_answer": "5.66",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 4 = 32 $$",
     "difficulty": "Medium"
   },
   {
@@ -11142,13 +11142,13 @@
     "topic": "Geometry",
     "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{16} + \\frac{y^2}{36} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "5.74",
-      "7",
-      "11",
-      "4"
+      "4.47",
+      "4",
+      "6",
+      "10"
     ],
-    "correct_answer": "5.74",
-    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 16 = 33 $$",
+    "correct_answer": "4.47",
+    "explanation": "$$ c^2 = a^2 - b^2 = 36 - 16 = 20 $$",
     "difficulty": "Medium"
   },
   {
@@ -11156,15 +11156,15 @@
     "set_id": 15,
     "set_name": "Set 15",
     "topic": "Geometry",
-    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{9} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
+    "question": "Find the focal length $$ c $$ of the ellipse $$ \\frac{x^2}{49} + \\frac{y^2}{9} = 1 $$ (Assume $$ a > b $$)",
     "options": [
-      "2.65",
-      "7",
+      "6.32",
       "3",
-      "4"
+      "7",
+      "10"
     ],
-    "correct_answer": "2.65",
-    "explanation": "$$ c^2 = a^2 - b^2 = 16 - 9 = 7 $$",
+    "correct_answer": "6.32",
+    "explanation": "$$ c^2 = a^2 - b^2 = 49 - 9 = 40 $$",
     "difficulty": "Medium"
   },
   {

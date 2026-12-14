@@ -29,7 +29,7 @@ export default function ExamDatesPage() {
           "@type": "FAQPage",
           mainEntity: [{"@type":"Question","name":"When is the next CSCA exam?","acceptedAnswer":{"@type":"Answer","text":"The published 2026\u201327 sittings are 14\u201315 Nov 2026 (registration closed 15\u201321 October), 19\u201320 Dec 2026, 23\u201324 Jan 2027, 13\u201314 Mar 2027, 24\u201325 Apr 2027 and 26\u201327 Jun 2027. Each runs over two days in Beijing time, and registration for later sittings opens on csca.cn."}},
 {"@type":"Question","name":"How much does the CSCA cost?","acceptedAnswer":{"@type":"Answer","text":"CNY 450 for one subject and CNY 700 for two or more, paid by Visa or Mastercard on the official portal. A retake is a new registration at the full fee."}},
-{"@type":"Question","name":"What time are the papers sat?","acceptedAnswer":{"@type":"Answer","text":"Each sitting runs one of two published blocks, in Beijing time (UTC+8). The 14:00 block: Professional Chinese 14:00\u201315:30, Mathematics 17:00\u201318:00 on day one; Physics 14:00\u201315:00, Chemistry 16:30\u201317:30 on day two. The 08:00 block: Professional Chinese 08:00\u201309:30, Mathematics 11:00\u201312:00 on day one; Physics 08:00\u201309:00, Chemistry 10:30\u201311:30 on day two. December 2026 and June 2027 run the 08:00 block; the exact time is on your Admission Ticket."}},
+{"@type":"Question","name":"What time are the papers sat?","acceptedAnswer":{"@type":"Answer","text":"Each sitting runs one of two published blocks, in Beijing time (UTC+8). The 14:00 block (Nov 2026, Jan, Mar, Apr 2027): Professional Chinese 14:00\u201315:30, Mathematics 17:00\u201318:00 on day one; Physics 14:00\u201315:00, Chemistry 16:30\u201317:30 on day two. The 08:00 block (Dec 2026, Jun 2027): Professional Chinese 08:00\u201309:30, Mathematics 11:00\u201312:00 on day one; Physics 08:00\u201309:00, Chemistry 10:30\u201311:30 on day two. Any changes are subject to the respective test notice and your Admission Ticket."}},
 {"@type":"Question","name":"How long before the test should I register?","acceptedAnswer":{"@type":"Answer","text":"As soon as the window opens. Registration windows are short \u2014 the November 2026 sitting was open for seven days \u2014 and details lock once the Admission Ticket is generated, so no changes or withdrawals are possible afterwards."}},
 {"@type":"Question","name":"How quickly do results arrive after a sitting?","acceptedAnswer":{"@type":"Answer","text":"Within 10 working days of the test date. The electronic report appears in your CSCA account and is valid for two years."}}],
         }}
@@ -41,9 +41,10 @@ export default function ExamDatesPage() {
             CSCA exam dates: six sittings a year. Pick the one your timezone allows.
           </h1>
           <p className="lead mt-5 max-w-2xl">
-            Every session starts simultaneously worldwide. That is why December, April and June are
-            civilised for Asia-Pacific candidates while January and March favour Europe, Africa and
-            the Americas.
+            Every session runs across two days and starts simultaneously worldwide — home-based
+            online and physical test centres share the same content, duration and scoring. November,
+            January, March and April start at 14:00 Beijing Time (UTC+8), while December and June
+            start at 08:00 Beijing Time.
           </p>
         </div>
       </section>
@@ -74,8 +75,8 @@ export default function ExamDatesPage() {
                       {sitting.registration}
                     </div>
                     <div className="flex items-center gap-1.5 text-[12px] text-ink-soft">
-                      <Globe2 className="h-3.5 w-3.5 text-ink-faint" />
-                      {sitting.region}
+                      <Globe2 className="h-3.5 w-3.5 shrink-0 text-ink-faint" />
+                      <span>{sitting.region}</span>
                     </div>
                     <div>
                       {closed ? (
@@ -171,8 +172,9 @@ export default function ExamDatesPage() {
           </div>
 
           <p className="mt-4 text-[11.5px] leading-relaxed text-ink-faint">
-            Source: CSCA official notice “2026年11月–2027年6月CSCA考试安排”, verified 13 Nov 2026. The
-            start time on your Admission Ticket is final.
+            Source: CSC official schedule “CSCA Test Schedule for November 2026 – June 2027”,
+            verified 15 Dec 2026. Candidates outside China must convert Beijing Time (UTC+8) to
+            local time; any changes are subject to the respective test notice and Admission Ticket.
           </p>
         </div>
 
@@ -180,11 +182,11 @@ export default function ExamDatesPage() {
           {[
             {
               title: "Home-based online (居家网考)",
-              body: "Remote-proctored on your own Windows computer with dual-device monitoring. The default format, and the only option where no centre is available.",
+              body: "Remote-proctored on your own Windows computer with dual-device monitoring. Runs simultaneously with physical test centres under identical content, duration and scoring standards.",
             },
             {
               title: "Computer-based centre (集中机考)",
-              body: "Sit at an authorised CSCA centre on equipment the centre provides. Added progressively in key source countries.",
+              body: "Sit at an authorised physical CSCA test centre on equipment the centre provides. Runs simultaneously with home-based online exams under identical content, duration and scoring standards.",
             },
           ].map((format) => (
             <div key={format.title} className="panel card-elevate p-5">
@@ -220,8 +222,8 @@ export default function ExamDatesPage() {
         </div>
 
         <p className="mt-6 text-[12px] text-ink-faint">
-          Dates shown correspond to the calendar published by CSCA in October 2026. Page reviewed{" "}
-          {formatDate(new Date("2026-10-27"))}.
+          Dates and start blocks follow the official CSC schedule for November 2026 – June 2027.
+          Page verified {formatDate(new Date("2026-12-15"))}.
         </p>
 
         <div className="mt-14">
@@ -230,9 +232,9 @@ export default function ExamDatesPage() {
             {[
               { q: "When is the next CSCA exam?", a: "The published 2026–27 sittings are 14–15 Nov 2026 (registration closed 15–21 October), 19–20 Dec 2026, 23–24 Jan 2027, 13–14 Mar 2027, 24–25 Apr 2027 and 26–27 Jun 2027. Each runs over two days in Beijing time, and registration for later sittings opens on csca.cn." },
               { q: "How much does the CSCA cost?", a: "CNY 450 for one subject and CNY 700 for two or more, paid by Visa or Mastercard on the official portal. A retake is a new registration at the full fee." },
-              { q: "What time are the papers sat?", a: "Each sitting runs one of two published blocks, in Beijing time (UTC+8). The 14:00 block (Jan, Mar, Apr 2027): Professional Chinese 14:00–15:30 and Mathematics 17:00–18:00 on day one; Physics 14:00–15:00 and Chemistry 16:30–17:30 on day two. The 08:00 block (Dec 2026, Jun 2027): Professional Chinese 08:00–09:30 and Mathematics 11:00–12:00 on day one; Physics 08:00–09:00 and Chemistry 10:30–11:30 on day two. Check your Admission Ticket for your exact appointment." },
+              { q: "What time are the papers sat?", a: "Each sitting runs one of two published blocks, in Beijing time (UTC+8). The 14:00 block (Nov 2026, Jan, Mar, Apr 2027): Professional Chinese 14:00–15:30 and Mathematics 17:00–18:00 on day one; Physics 14:00–15:00 and Chemistry 16:30–17:30 on day two. The 08:00 block (Dec 2026, Jun 2027): Professional Chinese 08:00–09:30 and Mathematics 11:00–12:00 on day one; Physics 08:00–09:00 and Chemistry 10:30–11:30 on day two. Any changes are subject to the respective test notice and Admission Ticket." },
               { q: "How long before the test should I register?", a: "As soon as the window opens. Registration windows are short — the November 2026 sitting was open for seven days — and details lock once the Admission Ticket is generated, so no changes or withdrawals are possible afterwards." },
-              { q: "How quickly do results arrive after a sitting?", a: "Within 10 working days of the test date. The electronic report appears in your CSCA account and is valid for two years." },
+              { q: "How quickly do results arrive after a sitting?", a: "For sessions from November 2026 onwards, results are released within 10 working days after the exam. The electronic report appears in your CSCA account and is valid for two years." },
             ].map((item) => (
               <details key={item.q} className="group px-4 py-3">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[12.5px] font-medium text-ink">

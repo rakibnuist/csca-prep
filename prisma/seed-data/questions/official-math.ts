@@ -283,8 +283,8 @@ export const officialMathQuestions: SeedQuestion[] = [
     difficulty: "MEDIUM",
     stem: "Which of the following inequalities is correct?",
     stemZh: "下列哪个不等式是正确的？",
-    options: ["2.1⁵ > 1.2⁵", "2.1⁻² > 1.2⁻²", "3.2⁻⁵ > 3.3⁻⁵", "0.75⁻⁰·² > 0.75⁻⁰·⁴"],
-    optionsZh: ["2.1⁵ > 1.2⁵", "2.1⁻² > 1.2⁻²", "3.2⁻⁵ > 3.3⁻⁵", "0.75⁻⁰·² > 0.75⁻⁰·⁴"],
+    options: ["2.1⁵ > 1.2⁵", "2.1⁻² > 1.2⁻²", "3.2⁻⁵ < 3.3⁻⁵", "0.75⁻⁰·² > 0.75⁻⁰·⁴"],
+    optionsZh: ["2.1⁵ > 1.2⁵", "2.1⁻² > 1.2⁻²", "3.2⁻⁵ < 3.3⁻⁵", "0.75⁻⁰·² > 0.75⁻⁰·⁴"],
     correct: 0,
     explanation:
       "The power function y = x⁵ is increasing on (0, +∞), so 2.1 > 1.2 gives 2.1⁵ > 1.2⁵. The other options violate monotonicity.",
@@ -541,11 +541,11 @@ export const officialMathQuestions: SeedQuestion[] = [
     stemZh: "函数 f(x) = |x|/(1 + |x|)（x ∈ ℝ）的值域是",
     options: ["(0, 1]", "[0, 1)", "[0, 1]", "(0, 1)"],
     optionsZh: ["(0, 1]", "[0, 1)", "[0, 1]", "(0, 1)"],
-    correct: 0,
+    correct: 1,
     explanation:
-      "|x| ≥ 0, so 1 + |x| ≥ 1 and 0 < |x|/(1 + |x|) ≤ 1. The value reaches 1 as |x| → ∞ and approaches 0 at x = 0 but is never 0, so the range is (0, 1].",
+      "For all x ∈ ℝ, |x| ≥ 0. At x = 0, f(0) = 0/(1 + 0) = 0, so 0 is included. Rewriting f(x) = 1 − 1/(1 + |x|), since 1 + |x| ≥ 1 we have 0 < 1/(1 + |x|) ≤ 1, so 0 ≤ f(x) < 1 (it approaches 1 as |x| → ∞ but never reaches 1). Hence the range is [0, 1).",
     explanationZh:
-      "|x| ≥ 0，故 1 + |x| ≥ 1，0 < |x|/(1 + |x|) ≤ 1。当 |x| → ∞ 时趋近 1，x = 0 时取 0 但 0 取不到，值域为 (0, 1]。",
+      "对任意 x ∈ ℝ，|x| ≥ 0。当 x = 0 时，f(0) = 0/(1 + 0) = 0，故 0 可以取到。改写为 f(x) = 1 − 1/(1 + |x|)，由 1 + |x| ≥ 1 得 0 < 1/(1 + |x|) ≤ 1，因此 0 ≤ f(x) < 1（当 |x| → ∞ 时趋近 1 但取不到 1）。故值域为 [0, 1)。",
     tags: ["functions", "range"],
   },
   {
@@ -571,9 +571,9 @@ export const officialMathQuestions: SeedQuestion[] = [
     optionsZh: ["−√2", "√2/2", "−√2/2", "√2"],
     correct: 2,
     explanation:
-      "a ∈ (−π/2, 0), so a/2 ∈ (−π/4, 0) and tan(a/2) < 0. tan(a/2) = √((1 − cos a)/(1 + cos a)) = √((1 − 1/3)/(1 + 1/3)) = √(1/2) = √2/2, so tan(a/2) = −√2/2.",
+      "a ∈ (−π/2, 0), so a/2 ∈ (−π/4, 0) and tan(a/2) < 0. Hence tan(a/2) = −√((1 − cos a)/(1 + cos a)) = −√((1 − 1/3)/(1 + 1/3)) = −√(1/2) = −√2/2.",
     explanationZh:
-      "a ∈ (−π/2, 0)，故 a/2 ∈ (−π/4, 0)，tan(a/2) < 0。tan(a/2) = √((1 − cos a)/(1 + cos a)) = √(1/2) = √2/2，故 tan(a/2) = −√2/2。",
+      "a ∈ (−π/2, 0)，故 a/2 ∈ (−π/4, 0)，tan(a/2) < 0。因此 tan(a/2) = −√((1 − cos a)/(1 + cos a)) = −√(1/2) = −√2/2。",
     tags: ["trigonometry", "half angle"],
   },
   {

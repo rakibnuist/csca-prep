@@ -233,7 +233,7 @@
       "3 M",
       "0.66 M",
       "0.33 M",
-      "3.00 M"
+      "0.50 M"
     ],
     "correct_answer": "0.33 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 1 / 3 = 0.33 M.",
@@ -248,7 +248,7 @@
     "options": [
       "5.00 M",
       "10.00 M",
-      "5 M",
+      "0.50 M",
       "0.20 M"
     ],
     "correct_answer": "5.00 M",
@@ -583,7 +583,7 @@
     "question": "Calculate the molarity of a solution containing 1 moles of solute in 2 L of solution.",
     "options": [
       "2.00 M",
-      "2 M",
+      "1.50 M",
       "1.00 M",
       "0.50 M"
     ],
@@ -633,7 +633,7 @@
       "1.00 M",
       "2.00 M",
       "16 M",
-      "1.00 M"
+      "0.50 M"
     ],
     "correct_answer": "1.00 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 4 / 4 = 1.00 M.",
@@ -663,7 +663,7 @@
     "question": "What is the general formula for an alkane with 2 carbon atoms?",
     "options": [
       "C2H2",
-      "C2H2",
+      "CH4",
       "C2H4",
       "C2H6"
     ],
@@ -711,7 +711,7 @@
     "question": "Calculate the molarity of a solution containing 2 moles of solute in 2 L of solution.",
     "options": [
       "1.00 M",
-      "1.00 M",
+      "0.50 M",
       "2.00 M",
       "4 M"
     ],
@@ -985,7 +985,7 @@
       "C2H6",
       "C2H2",
       "C2H4",
-      "C2H2"
+      "CH4"
     ],
     "correct_answer": "C2H4",
     "explanation": "The general formula for alkenes is CnH(2n).",
@@ -1001,7 +1001,7 @@
       "7",
       "8",
       "6",
-      "7"
+      "5"
     ],
     "correct_answer": "6",
     "explanation": "pH = -log[H+]. -log(10⁻6) = 6.",
@@ -1399,9 +1399,9 @@
     "question": "Calculate the molarity of a solution containing 1 moles of solute in 1 L of solution.",
     "options": [
       "1.00 M",
-      "1 M",
+      "0.50 M",
       "2.00 M",
-      "1.00 M"
+      "1.50 M"
     ],
     "correct_answer": "1.00 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 1 / 1 = 1.00 M.",
@@ -1464,7 +1464,7 @@
     "options": [
       "0",
       "14",
-      "14",
+      "33",
       "28"
     ],
     "correct_answer": "28",
@@ -1625,7 +1625,7 @@
       "0.25 M",
       "4.00 M",
       "8.00 M",
-      "4 M"
+      "0.50 M"
     ],
     "correct_answer": "4.00 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 4 / 1 = 4.00 M.",
@@ -1751,8 +1751,8 @@
     "question": "What is the pH of a solution with a hydrogen ion concentration [H+] of 1 × 10⁻7?",
     "options": [
       "7",
-      "7",
-      "7",
+      "5",
+      "6",
       "8"
     ],
     "correct_answer": "7",
@@ -1799,7 +1799,7 @@
     "question": "Calculate the molarity of a solution containing 1 moles of solute in 5 L of solution.",
     "options": [
       "5.00 M",
-      "5 M",
+      "0.50 M",
       "0.20 M",
       "0.40 M"
     ],
@@ -2150,7 +2150,7 @@
     "topic": "Solutions",
     "question": "Calculate the molarity of a solution containing 3 moles of solute in 1 L of solution.",
     "options": [
-      "3 M",
+      "0.50 M",
       "3.00 M",
       "6.00 M",
       "0.33 M"
@@ -2185,7 +2185,7 @@
       "10",
       "20",
       "30",
-      "10"
+      "35"
     ],
     "correct_answer": "30",
     "explanation": "Mass number = Protons + Neutrons = 20 + 10 = 30.",
@@ -2295,9 +2295,9 @@
     "question": "A solution has a pH of 7. What is its pOH?",
     "options": [
       "7",
-      "7",
+      "5",
       "21",
-      "7"
+      "6"
     ],
     "correct_answer": "7",
     "explanation": "pH + pOH = 14. Thus, pOH = 14 - 7 = 7.",
@@ -2440,8 +2440,8 @@
     "options": [
       "2.00 M",
       "4.00 M",
-      "2 M",
-      "0.50 M"
+      "0.50 M",
+      "1.50 M"
     ],
     "correct_answer": "2.00 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 2 / 1 = 2.00 M.",
@@ -2633,7 +2633,7 @@
       "7",
       "14",
       "21",
-      "7"
+      "26"
     ],
     "correct_answer": "21",
     "explanation": "Mass number = Protons + Neutrons = 14 + 7 = 21.",
@@ -3865,7 +3865,7 @@
       "0",
       "38",
       "19",
-      "19"
+      "43"
     ],
     "correct_answer": "38",
     "explanation": "Mass number = Protons + Neutrons = 19 + 19 = 38.",
@@ -4025,7 +4025,7 @@
       "1.00 M",
       "2.00 M",
       "9 M",
-      "1.00 M"
+      "0.50 M"
     ],
     "correct_answer": "1.00 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 3 / 3 = 1.00 M.",
@@ -4279,7 +4279,7 @@
     "question": "An isotope has 18 protons and 9 neutrons. What is its mass number?",
     "options": [
       "9",
-      "9",
+      "32",
       "18",
       "27"
     ],
@@ -5000,7 +5000,7 @@
     "options": [
       "10",
       "30",
-      "10",
+      "35",
       "20"
     ],
     "correct_answer": "30",
@@ -5593,7 +5593,7 @@
       "0.25 M",
       "0.50 M",
       "4 M",
-      "4.00 M"
+      "1.50 M"
     ],
     "correct_answer": "0.25 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 1 / 4 = 0.25 M.",
@@ -5945,7 +5945,7 @@
       "1.00 M",
       "25 M",
       "2.00 M",
-      "1.00 M"
+      "0.50 M"
     ],
     "correct_answer": "1.00 M",
     "explanation": "Molarity (M) = moles / Volume(L) = 5 / 5 = 1.00 M.",
@@ -5977,7 +5977,7 @@
       "22",
       "11",
       "33",
-      "11"
+      "38"
     ],
     "correct_answer": "33",
     "explanation": "Mass number = Protons + Neutrons = 11 + 22 = 33.",
@@ -6008,7 +6008,7 @@
     "options": [
       "9",
       "18",
-      "9",
+      "32",
       "27"
     ],
     "correct_answer": "27",
@@ -6567,7 +6567,7 @@
     "question": "An isotope has 15 protons and 15 neutrons. What is its mass number?",
     "options": [
       "15",
-      "15",
+      "35",
       "0",
       "30"
     ],
@@ -7321,7 +7321,7 @@
       "0",
       "16",
       "32",
-      "16"
+      "37"
     ],
     "correct_answer": "32",
     "explanation": "Mass number = Protons + Neutrons = 16 + 16 = 32.",
@@ -8793,7 +8793,7 @@
       "24",
       "16",
       "8",
-      "8"
+      "29"
     ],
     "correct_answer": "24",
     "explanation": "Mass number = Protons + Neutrons = 8 + 16 = 24.",
@@ -9049,7 +9049,7 @@
       "6",
       "12",
       "18",
-      "6"
+      "19"
     ],
     "correct_answer": "18",
     "explanation": "Mass number = Protons + Neutrons = 12 + 6 = 18.",
@@ -9943,7 +9943,7 @@
     "question": "An isotope has 20 protons and 20 neutrons. What is its mass number?",
     "options": [
       "20",
-      "20",
+      "45",
       "0",
       "40"
     ],
@@ -10424,7 +10424,7 @@
     "options": [
       "0",
       "6",
-      "6",
+      "13",
       "12"
     ],
     "correct_answer": "12",
@@ -10505,7 +10505,7 @@
       "22",
       "0",
       "11",
-      "11"
+      "27"
     ],
     "correct_answer": "22",
     "explanation": "Mass number = Protons + Neutrons = 11 + 11 = 22.",
@@ -11097,7 +11097,7 @@
       "36",
       "0",
       "18",
-      "18"
+      "41"
     ],
     "correct_answer": "36",
     "explanation": "Mass number = Protons + Neutrons = 18 + 18 = 36.",
@@ -11144,7 +11144,7 @@
     "options": [
       "9",
       "0",
-      "9",
+      "19",
       "18"
     ],
     "correct_answer": "18",

@@ -6,9 +6,15 @@
  * engines to ignore the field. Bump CONTENT_UPDATED when you change copy, and
  * add an entry to UPDATES so the changelog and the sitemap agree.
  */
-export const CONTENT_UPDATED = "2026-11-16";
+export const CONTENT_UPDATED = "2026-12-15";
 
 export const UPDATES: { date: string; title: string; body: string; href?: string }[] = [
+  {
+    date: "2026-12-15",
+    title: "Synced entire site to the CSC 2025 syllabi and Nov 2026 – Jun 2027 schedule",
+    body: "Aligned all Mathematics, Physics and Chemistry module titles, topic scopes, examination purpose cards and format tables to the official CSC 2025 Edition syllabi, and corrected the 08:00/14:00 sitting block labels and simultaneous online/centre delivery notes across /exam-dates, /csca and /syllabus.",
+    href: "/syllabus",
+  },
   {
     date: "2026-11-16",
     title: "08:00 and 14:00 sitting blocks synced across country guides, FAQs and /llms.txt",

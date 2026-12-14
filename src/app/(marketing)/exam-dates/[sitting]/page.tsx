@@ -163,11 +163,12 @@ export default async function SittingPage({ params }: { params: Promise<{ sittin
           <section id="who">
             <h2>Who this sitting suits</h2>
             <p>
-              {sitting.region === "Asia-Pacific friendly"
-                ? `The ${sitting.block} Beijing start lands in the ${sitting.block === "08:00" ? "morning" : "afternoon or early evening"} across Asia-Pacific, so this sitting is the comfortable choice if you are in that region.`
-                : `The ${sitting.block} Beijing start lands ${sitting.block === "08:00" ? "overnight or in the early morning" : "in the morning"} across Europe, Africa and the Americas, which makes this sitting the practical one for those regions.`}{" "}
-              It feeds the {sitting.intake} intake, so a score from here arrives with room for the
-              university deadlines that follow.
+              {sitting.block === "08:00"
+                ? "The 08:00 Beijing Time (UTC+8) start lands in the morning across Asia-Pacific and the previous evening across the Americas, while Europe and Africa face an overnight start."
+                : "The 14:00 Beijing Time (UTC+8) start lands in the morning across Europe and Africa and in the afternoon across Asia-Pacific, making it the most practical daytime block for those regions."}{" "}
+              Home-based online exams and computer-based exams at physical test centres run
+              simultaneously with the same content, duration and scoring standards. Results are
+              released within 10 working days after the exam, feeding the {sitting.intake} intake.
             </p>
             <div className="not-prose my-5 rounded-xl border border-gold/30 bg-gold-soft/40 px-4 py-3 text-[12px] leading-relaxed text-ink-soft">
               <p className="flex items-center gap-1.5 font-medium text-ink">
@@ -220,8 +221,16 @@ export default async function SittingPage({ params }: { params: Promise<{ sittin
                 <dd className="text-ink">{sitting.label}</dd>
               </div>
               <div className="flex justify-between gap-2">
+                <dt className="text-ink-faint">Start block</dt>
+                <dd className="text-ink tabular">{sitting.block} Beijing (UTC+8)</dd>
+              </div>
+              <div className="flex justify-between gap-2">
                 <dt className="text-ink-faint">Registration</dt>
                 <dd className="text-right text-ink">{sitting.registration}</dd>
+              </div>
+              <div className="flex justify-between gap-2">
+                <dt className="text-ink-faint">Results</dt>
+                <dd className="text-ink">Within 10 working days</dd>
               </div>
               <div className="flex justify-between gap-2">
                 <dt className="text-ink-faint">Intake</dt>

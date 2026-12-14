@@ -36,8 +36,8 @@ export const SUBJECTS: SubjectSpec[] = [
     totalMarks: 100,
     language: "en+zh",
     blurbEn:
-      "Sets, inequalities, functions, sequences, calculus basics, analytic geometry, vectors, complex numbers, probability and statistics.",
-    blurbZh: "集合与不等式、函数、数列、导数、解析几何、向量、复数、概率与统计。",
+      "Sets and inequalities, functions (elementary functions, sequences, calculus basics), geometry and algebra (plane analytic geometry, vectors, complex numbers, solid geometry), probability and statistics.",
+    blurbZh: "集合与不等式、函数（基本初等函数、数列、导数与微积分初步）、几何与代数（平面解析几何、向量、复数、空间几何）、概率与统计。",
     accent: "vermillion",
   },
   {
@@ -51,8 +51,8 @@ export const SUBJECTS: SubjectSpec[] = [
     totalMarks: 100,
     language: "en+zh",
     blurbEn:
-      "Mechanics, electromagnetism, thermodynamics, optics and modern physics at Chinese senior-high / early-university level.",
-    blurbZh: "力学、电磁学、热学、光学与现代物理。",
+      "Mechanics, electromagnetism, thermodynamics, optics and modern physics — core competencies for undergraduate science and engineering programmes in China.",
+    blurbZh: "力学、电磁学、热学、光学与现代物理，考查来华攻读理工科本科所需的核心物理素养。",
     accent: "jade",
   },
   {
@@ -66,8 +66,8 @@ export const SUBJECTS: SubjectSpec[] = [
     totalMarks: 100,
     language: "en+zh",
     blurbEn:
-      "Chemical calculations, substance properties and reactions, theories and laws, laboratory practice and industrial processes.",
-    blurbZh: "化学计算、物质性质与反应、化学理论与规律、实验与应用。",
+      "Basic chemical concepts and calculations, properties and reactions of substances, chemical theories and laws, chemical experiments and applications.",
+    blurbZh: "化学基本概念与计算、物质性质与反应、化学理论与规律、化学实验与应用。",
     accent: "gold",
   },
   {
