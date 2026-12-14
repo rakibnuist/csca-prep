@@ -11,7 +11,9 @@ import {
   Clock,
   CreditCard,
   ExternalLink,
+  Globe2,
   Loader2,
+  ShieldCheck,
   Sparkles,
   Tag,
   X,
@@ -363,46 +365,67 @@ export function EpayCheckout({
   }
 
   const canPayOnline = methods.length > 0 || pricing.totalAmountCents === 0;
+  const approxUsd = Math.max(1, Math.round(pricing.totalAmountCents / 710));
+  const displayMethodName = (name: string) => {
+    if (!zh && /支付宝/.test(name)) return "Alipay (CNY)";
+    if (!zh && /微信/.test(name)) return "WeChat Pay (CNY)";
+    return name;
+  };
 
   return (
     <div className="space-y-6">
       {currentPlan !== "LIFETIME" ? (
         <section
           id="checkout"
-          className="scroll-mt-24 rounded-2xl border border-vermillion/25 bg-card p-6 shadow-xs"
+          className="scroll-mt-24 rounded-2xl border-2 border-vermillion/35 bg-card p-6 shadow-sm"
         >
-          <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
-              <p className="text-[11px] font-medium tracking-[0.14em] text-vermillion uppercase">
-                {zh ? "在线支付开通" : "Instant online checkout"}
+              <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.14em] text-vermillion uppercase">
+                <Sparkles className="h-3.5 w-3.5" />
+                {zh ? "即时在线开通" : "Instant Pro upgrade"}
               </p>
-              <h2 className="mt-1 font-display text-xl text-ink">
+              <h2 className="mt-1 font-display text-2xl font-bold text-ink">
                 {currentPlan === "PRO"
                   ? zh
                     ? "续期专业版"
-                    : "Extend Pro access"
+                    : "Extend your Pro access"
                   : zh
-                    ? "开通专业版并立即支付"
-                    : "Unlock Pro & pay online"}
+                    ? "解锁全部真题计时模拟与无限次练习"
+                    : "Unlock timed official papers & unlimited mocks"}
               </h2>
             </div>
-            <Sparkles className="h-4 w-4 text-gold" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-jade/25 bg-jade-soft px-3 py-1 text-[11px] font-semibold text-jade">
+              <ShieldCheck className="h-3.5 w-3.5" />
+              {zh ? "14 天无理由退款" : "14-day full refund"}
+            </span>
           </div>
 
           {/* Selected Pro Plan Summary */}
-          <div className="mt-4 rounded-xl border border-vermillion/35 bg-vermillion/5 p-4">
-            <div className="flex items-center justify-between gap-2">
-              <span className="font-display text-base font-semibold text-ink">
-                {zh ? proPlan.nameZh : proPlan.nameEn}
-              </span>
-              <span className="font-display text-lg font-semibold tabular-nums text-vermillion">
-                {formatCny(proPlan.priceCents)}
-              </span>
+          <div className="mt-4 rounded-xl border border-vermillion/25 bg-gradient-to-r from-indigo-soft/70 to-paper p-4">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <span className="font-display text-base font-bold text-ink">
+                  CSCA Master {zh ? proPlan.nameZh : proPlan.nameEn}
+                </span>
+                <p className="mt-0.5 text-[11.5px] font-medium text-ink-soft">
+                  {zh ? proPlan.periodZh : `${proPlan.periodEn} · One-time payment, no subscription`}
+                </p>
+              </div>
+              <div className="text-right">
+                <div className="flex items-baseline justify-end gap-2">
+                  <span className="font-display text-2xl font-bold tabular-nums text-vermillion">
+                    {formatCny(proPlan.priceCents)}
+                  </span>
+                  {!zh && (
+                    <span className="rounded-md bg-white px-2 py-0.5 text-[11.5px] font-semibold text-indigo shadow-xs">
+                      ≈ ${Math.max(1, Math.round(proPlan.priceCents / 710))} USD
+                    </span>
+                  )}
+                </div>
+              </div>
             </div>
-            <p className="mt-0.5 text-[11.5px] font-medium text-ink-soft">
-              {zh ? proPlan.periodZh : proPlan.periodEn}
-            </p>
-            <p className="mt-2 text-[11.5px] leading-relaxed text-ink-soft">
+            <p className="mt-2 text-[12px] leading-relaxed text-ink-soft">
               {zh ? proPlan.summaryZh : proPlan.summaryEn}
             </p>
           </div>
@@ -503,7 +526,7 @@ export function EpayCheckout({
                           </span>
                           <div className="min-w-0">
                             <p className="truncate text-xs font-semibold text-ink">
-                              {method.name}
+                              {displayMethodName(method.name)}
                             </p>
                             {hasFee ? (
                               <p className="text-[10.5px] text-ink-faint">
@@ -516,7 +539,7 @@ export function EpayCheckout({
                               </p>
                             ) : (
                               <p className="text-[10.5px] text-ink-faint">
-                                {zh ? "即时自动开通" : "Instant activation"}
+                                {zh ? "即时自动开通" : "Instant automatic unlock"}
                               </p>
                             )}
                           </div>
@@ -525,6 +548,27 @@ export function EpayCheckout({
                       </button>
                     );
                   })}
+
+                  {/* Direct international payment bridge so non-Alipay students never abandon */}
+                  <a
+                    href="#international-pay"
+                    className="flex items-center justify-between gap-3 rounded-xl border border-dashed border-indigo/40 bg-indigo-soft/35 px-3.5 py-2.5 text-left transition hover:border-indigo hover:bg-indigo-soft/65"
+                  >
+                    <div className="flex min-w-0 items-center gap-2.5">
+                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-indigo/20 bg-white text-indigo">
+                        <Globe2 className="h-4 w-4" />
+                      </span>
+                      <div className="min-w-0">
+                        <p className="truncate text-xs font-semibold text-ink">
+                          {zh ? "无支付宝？海外卡片 / 银行转账" : "No Alipay? Visa / Card / Local Pay"}
+                        </p>
+                        <p className="text-[10.5px] text-indigo">
+                          {zh ? "填写下方快速开通通道 ↓" : "Fast WhatsApp / invoice activation ↓"}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-indigo" />
+                  </a>
                 </div>
               )}
             </div>
@@ -535,9 +579,14 @@ export function EpayCheckout({
             <div className="space-y-0.5 text-xs">
               <div className="flex items-baseline gap-2">
                 <span className="text-ink-soft">{zh ? "实付金额：" : "Total due:"}</span>
-                <span className="font-display text-2xl font-semibold tabular-nums text-ink">
+                <span className="font-display text-2xl font-bold tabular-nums text-ink">
                   {formatCny(pricing.totalAmountCents)}
                 </span>
+                {!zh && pricing.totalAmountCents > 0 && (
+                  <span className="text-[12px] font-medium text-ink-soft">
+                    (≈ ${approxUsd} USD)
+                  </span>
+                )}
               </div>
               {pricing.discountCents > 0 || pricing.handlingFeeCents > 0 ? (
                 <p className="text-[11px] text-ink-faint">
@@ -551,7 +600,7 @@ export function EpayCheckout({
                 </p>
               ) : (
                 <p className="text-[11px] text-ink-faint">
-                  {zh ? "支付完成后系统自动升级账户权限。" : "Access unlocks automatically as soon as payment settles."}
+                  {zh ? "支付完成后系统自动升级账户权限。" : "Unlocks Pro automatically as soon as Alipay confirms."}
                 </p>
               )}
             </div>
@@ -560,7 +609,7 @@ export function EpayCheckout({
               type="button"
               onClick={handleCheckout}
               disabled={!canPayOnline || submitting}
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-vermillion px-5 text-[13px] font-medium text-paper transition hover:bg-vermillion-deep disabled:cursor-not-allowed disabled:opacity-50"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-vermillion px-5 text-[13.5px] font-semibold text-white shadow-sm transition hover:bg-vermillion-deep disabled:cursor-not-allowed disabled:opacity-50"
             >
               {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : null}
               {submitting
@@ -573,8 +622,8 @@ export function EpayCheckout({
                     : "Activate now (¥0)"
                   : selectedMethod
                     ? zh
-                      ? `立即支付 ${formatCny(pricing.totalAmountCents)} (${selectedMethod.name})`
-                      : `Pay ${formatCny(pricing.totalAmountCents)} with ${selectedMethod.name}`
+                      ? `立即支付 ${formatCny(pricing.totalAmountCents)} (${displayMethodName(selectedMethod.name)})`
+                      : `Pay ${formatCny(pricing.totalAmountCents)} via ${displayMethodName(selectedMethod.name)}`
                     : zh
                       ? "暂无可用通道"
                       : "Payment unavailable"}

@@ -7,6 +7,7 @@ import {
   FileText,
   Play,
   ShieldCheck,
+  Sparkles,
 } from "lucide-react";
 import { prisma } from "@/lib/db";
 import { requireUser } from "@/lib/auth";
@@ -159,6 +160,31 @@ export default async function OfficialPapersPage({
 
       <AppBody>
         <TrackSwitch track={track} />
+
+        {!access.isPro && (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermillion/25 bg-gradient-to-r from-indigo-soft/75 via-white to-paper px-4 py-3.5">
+            <div className="min-w-0 flex-1">
+              <p className="flex items-center gap-1.5 text-[12px] font-semibold text-ink">
+                <Sparkles className="h-3.5 w-3.5 shrink-0 text-vermillion" />
+                {track === "CN"
+                  ? "学习模式永久免费 · 专业版解锁 60 分钟官方计时作答"
+                  : "Study mode is free — sit these real past papers on the 60-min exam clock with Pro"}
+              </p>
+              <p className="mt-0.5 text-[11.5px] text-ink-soft">
+                {track === "CN"
+                  ? "一次付费 ¥99 享全申请季 12 个月权限，支持支付宝及海外支付，14 天无理由退款。"
+                  : "One-time ¥99 (~$14 USD) for the full 12-month cycle · Alipay & international payment · 14-day full refund."}
+              </p>
+            </div>
+            <Link
+              href={trackLink("/app/billing", track) + "#checkout"}
+              className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-xl bg-vermillion px-4 text-[12px] font-semibold text-white shadow-xs transition hover:bg-vermillion-deep"
+            >
+              {track === "CN" ? "开通专业版 ¥99" : "Unlock Timed Mode — ¥99 (~$14)"}
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+        )}
 
         {/* Collection selector */}
 

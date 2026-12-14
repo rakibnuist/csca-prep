@@ -22,6 +22,7 @@ import {
   Trophy,
   Play,
   Languages,
+  Sparkles,
 } from "lucide-react";
 import { Logo } from "@/components/site/logo";
 import { cn, initials } from "@/lib/utils";
@@ -228,6 +229,28 @@ export function AppSidebar({
       </nav>
 
       <div className="shrink-0 border-t border-line/70 p-3">
+        {user.plan === "FREE" && (
+          <Link
+            href={`${base}/billing#checkout`}
+            onClick={() => setOpen(false)}
+            className="mb-2.5 block rounded-xl border border-vermillion/25 bg-gradient-to-br from-indigo-soft/80 to-white p-3 transition hover:border-vermillion/50 hover:shadow-xs"
+          >
+            <div className="flex items-center justify-between gap-1.5">
+              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-vermillion">
+                <Sparkles className="h-3 w-3" />
+                {zh ? "升级专业版" : "Upgrade to Pro"}
+              </span>
+              <span className="rounded-md bg-vermillion px-1.5 py-0.5 text-[10px] font-semibold text-white tabular">
+                {zh ? "¥99" : "¥99 · ~$14"}
+              </span>
+            </div>
+            <p className="mt-1 text-[11px] leading-snug text-ink-soft">
+              {zh
+                ? "解锁官方真题计时作答与无限次模拟卷"
+                : "Sit official past papers on the clock + unlimited mocks"}
+            </p>
+          </Link>
+        )}
         <div className="flex items-center gap-2.5 rounded-lg px-1 py-1.5">
           <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink text-[11px] font-medium text-paper">
             {initials(user.name ?? user.email)}

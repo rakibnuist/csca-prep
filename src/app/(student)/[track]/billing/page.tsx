@@ -135,237 +135,208 @@ export default async function BillingPage({
         }
       />
 
-      <AppBody className="max-w-[920px]">
+      <AppBody className="max-w-[980px]">
         {highlightedOrder ? (
           <OrderStatusBanner initialOrder={highlightedOrder} track={track} />
         ) : null}
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.05fr_0.95fr]">
-          {/* Current plan */}
-          <div className="panel min-w-0 p-6">
-            <div className="flex items-center justify-between">
-              <p className="text-[11px] tracking-[0.14em] text-ink-faint uppercase">
-                {zh ? "当前方案" : "Current plan"}
-              </p>
-              {access.isPro ? (
-                <Sparkles className="h-4 w-4 text-gold" />
-              ) : (
-                <KeyRound className="h-4 w-4 text-ink-faint" />
-              )}
+        {/* Primary conversion zone: Online Checkout FIRST above the fold for Free users */}
+        {!access.isPro ? (
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+            <div className="min-w-0 space-y-6">
+              <EpayCheckout
+                track={track}
+                currentPlan={access.plan}
+                proPlan={proPlan}
+                methods={paymentMethods}
+                recentOrders={recentOrders}
+              />
+
+              {/* International / Non-Alipay payment option prominently reachable */}
+              <div
+                id="international-pay"
+                className="scroll-mt-24 rounded-2xl border border-indigo/25 bg-card p-6 shadow-xs"
+              >
+                <p className="text-[11px] font-semibold tracking-[0.14em] text-indigo uppercase">
+                  {zh
+                    ? "海外支付 / 无需支付宝"
+                    : "Paying outside China? No Alipay needed"}
+                </p>
+                <h2 className="mt-1 font-display text-xl font-bold text-ink">
+                  {zh
+                    ? "通过国际银行卡、本地转账或人工协助开通"
+                    : "Pay via Visa / Mastercard, local bank, bKash, or WhatsApp invoice"}
+                </h2>
+                <p className="mt-1.5 mb-4 text-[12.5px] leading-relaxed text-ink-soft">
+                  {zh
+                    ? "如果你不在中国大陆或没有支付宝，提交下方信息，我们会在工作日快速通过 WhatsApp 或邮箱发送国际付款方式与即时激活码（¥99 ≈ $14 USD）。"
+                    : "Most CSCA candidates apply from outside China. Tell us your preferred payment method below and our team sends a direct payment link or Pro activation code via WhatsApp / email (¥99 ≈ $14 USD one-time)."}
+                </p>
+                <ProRequestForm
+                  name={profile?.name ?? ""}
+                  email={profile?.email ?? session.email}
+                  whatsapp={profile?.whatsapp ?? ""}
+                  country={profile?.country ?? ""}
+                  zh={zh}
+                />
+              </div>
             </div>
-            <p className="mt-3 font-display text-4xl text-ink">{planName}</p>
-            <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
-              {access.plan === "FREE"
-                ? zh
-                  ? `每套原创模拟卷 ${FREE_ATTEMPTS_PER_ORIGINAL} 次，每科练习卷 01–${FREE_SETS_PER_SUBJECT} 各 ${FREE_ATTEMPTS_PER_SET} 次，官方真题可免费学习。`
-                  : `${FREE_ATTEMPTS_PER_ORIGINAL} attempts on each original mock, ${FREE_ATTEMPTS_PER_SET} attempts on practice sets 01–${FREE_SETS_PER_SUBJECT} per subject, and every official paper free to study.`
-                : access.plan === "LIFETIME"
-                  ? zh
-                    ? "全部功能、全部试卷，永不过期。"
-                    : "Every feature, on every paper, with no expiry."
-                  : zh
-                    ? `生效中${access.proExpiresAt ? `，有效期至 ${formatDate(access.proExpiresAt)}` : ""}${access.proDaysLeft != null ? ` · 剩余 ${access.proDaysLeft} 天` : ""}。`
-                    : `Active${access.proExpiresAt ? ` until ${formatDate(access.proExpiresAt)}` : ""}${access.proDaysLeft != null ? ` · ${access.proDaysLeft} days left` : ""}.`}
-            </p>
 
-            <ul className="mt-5 space-y-2.5 text-[12.5px] text-ink-soft">
-              <li className="flex gap-2">
-                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" />
-                <span>
-                  {zh ? (
-                    <>
-                      全部 {PAPER_STATS.official + PAPER_STATS.review} 套官方真题与复习卷 —— 所有账号
-                      <span className="font-medium text-ink">免费学习</span>
-                    </>
-                  ) : (
-                    <>
-                      All {PAPER_STATS.official + PAPER_STATS.review} official papers —{" "}
-                      <span className="font-medium text-ink">study free</span> on every account
-                    </>
-                  )}
-                </span>
-              </li>
-              <li className="flex gap-2">
-                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" />
-                <span>
+            <div className="min-w-0 space-y-5">
+              {/* Current plan & what Pro unlocks */}
+              <div className="panel min-w-0 p-6">
+                <div className="flex items-center justify-between">
+                  <p className="text-[11px] font-semibold tracking-[0.14em] text-ink-faint uppercase">
+                    {zh ? "当前方案" : "Current plan"}
+                  </p>
+                  <KeyRound className="h-4 w-4 text-ink-faint" />
+                </div>
+                <p className="mt-2 font-display text-3xl font-bold text-ink">{planName}</p>
+                <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
                   {zh
-                    ? `题库全部 ${PAPER_STATS.questions.toLocaleString()} 道题目与专题练习`
-                    : `All ${PAPER_STATS.questions.toLocaleString()} questions, lessons and topic drills`}
-                </span>
-              </li>
-              <li className="flex gap-2">
-                {access.isPro ? (
-                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
-                ) : (
-                  <span className="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center text-ink-faint">·</span>
-                )}
-                <span className={access.isPro ? "text-ink" : ""}>
-                  {zh
-                    ? `全库 ${SITTABLE_PAPERS} 套模拟卷不限作答次数`
-                    : `Unlimited attempts on all ${SITTABLE_PAPERS} mock papers`}
-                </span>
-              </li>
-              <li className="flex gap-2">
-                {access.isPro ? (
-                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
-                ) : (
-                  <span className="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center text-ink-faint">·</span>
-                )}
-                <span className={access.isPro ? "text-ink" : ""}>
-                  {zh
-                    ? "在官方计时模式下作答真题并按标准评分"
-                    : "Sit official papers on the clock, scored against the published key"}
-                </span>
-              </li>
-              <li className="flex gap-2">
-                {access.isPro ? (
-                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
-                ) : (
-                  <span className="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center text-ink-faint">·</span>
-                )}
-                <span className={access.isPro ? "text-ink" : ""}>
-                  {zh ? "自适应学习计划与完整历史记录" : "Adaptive study plan and full history"}
-                </span>
-              </li>
-            </ul>
+                    ? `每套原创模拟卷 ${FREE_ATTEMPTS_PER_ORIGINAL} 次，每科练习卷 01–${FREE_SETS_PER_SUBJECT} 各 ${FREE_ATTEMPTS_PER_SET} 次，官方真题免费学习。`
+                    : `${FREE_ATTEMPTS_PER_ORIGINAL} attempts on each original mock, ${FREE_ATTEMPTS_PER_SET} attempts on sets 01–${FREE_SETS_PER_SUBJECT} per subject, and every official paper free to study.`}
+                </p>
 
-            {access.isPro && (
-              <div className="mt-6 flex flex-wrap gap-2">
+                <p className="mt-5 text-[11px] font-semibold tracking-[0.12em] text-vermillion uppercase">
+                  {zh ? "升级专业版立即解锁" : "What Pro unlocks instantly"}
+                </p>
+                <ul className="mt-2.5 space-y-2 text-[12.5px] text-ink-soft">
+                  <li className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-vermillion" />
+                    <span className="text-ink">
+                      {zh
+                        ? `全库 ${SITTABLE_PAPERS} 套模拟卷不限次计时作答`
+                        : `Unlimited timed attempts on all ${SITTABLE_PAPERS} mock papers`}
+                    </span>
+                  </li>
+                  <li className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-vermillion" />
+                    <span className="text-ink">
+                      {zh
+                        ? `全部 ${PAPER_STATS.official + PAPER_STATS.review} 套官方真题在 60 分钟真实倒计时下作答评分`
+                        : `Sit all ${PAPER_STATS.official + PAPER_STATS.review} official past papers on the 60-min clock`}
+                    </span>
+                  </li>
+                  <li className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-vermillion" />
+                    <span className="text-ink">
+                      {zh ? "按薄弱知识点自动生成的自适应学习计划" : "Weak-topic adaptive study plan & full attempt history"}
+                    </span>
+                  </li>
+                  <li className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" />
+                    <span>
+                      {zh ? "一次付费有效 12 个月 · 14 天无理由全额退款" : "One-time payment (12 months) · 14-day full refund"}
+                    </span>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Compact voucher / activation code card */}
+              <div
+                id="redeem"
+                className="min-w-0 scroll-mt-24 rounded-2xl border border-line bg-paper-deep/50 p-5"
+              >
+                <div className="flex items-center gap-2">
+                  <Crown className="h-4 w-4 text-gold" />
+                  <p className="text-[11px] font-semibold tracking-[0.14em] text-ink-faint uppercase">
+                    {zh ? "已有兑换码或合作机构码？" : "Have a Pro voucher or partner code?"}
+                  </p>
+                </div>
+                <p className="mt-1.5 text-[12px] leading-relaxed text-ink-soft">
+                  {zh
+                    ? "输入兑换码即可立即激活专业版，无需支付。"
+                    : "Redeem a school, scholarship, or partner activation code for instant Pro access."}
+                </p>
+                <div className="mt-4">
+                  <RedeemForm track={track} />
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-line bg-card p-5">
+                <p className="text-[12.5px] font-semibold text-ink">
+                  {zh ? "永远保持免费的内容" : "What stays free, always"}
+                </p>
+                <p className="mt-1.5 text-[12px] leading-relaxed text-ink-soft">
+                  {zh
+                    ? `免费版不是试用版。你可以长期享有全部 ${PAPER_STATS.questions.toLocaleString()} 道题库、专题练习与官方真题学习模式——永不过期。`
+                    : `The free tier never expires. You keep all ${PAPER_STATS.questions.toLocaleString()} topic drill questions, 54 lessons, 25 full mocks, and the full official past-paper archive in Study mode.`}
+                </p>
                 <Link
-                  href={trackLink("/app/mocks", track)}
-                  className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-vermillion px-4 text-[12.5px] font-medium text-paper transition hover:bg-vermillion-deep"
+                  href="/pricing"
+                  className="mt-2.5 inline-flex items-center gap-1 text-[12px] font-medium text-vermillion hover:underline"
                 >
-                  <Play className="h-3.5 w-3.5" /> {zh ? "做一套模拟卷" : "Sit a mock"}
-                </Link>
-                <Link
-                  href={trackLink("/app/official", track)}
-                  className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-line-strong bg-card px-4 text-[12.5px] font-medium text-ink transition hover:border-ink/30"
-                >
-                  <BookOpen className="h-3.5 w-3.5" /> {zh ? "官方真题" : "Official papers"}
+                  {zh ? "查看完整权益对比" : "Full Free vs Pro comparison"} <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
-            )}
-          </div>
-
-          {/* Redeem */}
-          <div
-            id="redeem"
-            className={
-              access.isPro
-                ? "panel min-w-0 p-6"
-                : "min-w-0 scroll-mt-24 rounded-2xl border border-vermillion/25 bg-vermillion/5 p-6"
-            }
-          >
-            <div className="flex items-center gap-2">
-              {!access.isPro && <Crown className="h-4 w-4 text-vermillion" />}
-              <p className="text-[11px] font-medium tracking-[0.14em] text-ink-faint uppercase">
-                {access.isPro
-                  ? zh
-                    ? "兑换更多兑换码"
-                    : "Redeem another code"
-                  : zh
-                    ? "输入你的专业版兑换码"
-                    : "Redeem your Pro code"}
-              </p>
             </div>
-            <p className="mt-2 font-display text-xl text-ink">
-              {access.isPro
-                ? zh
-                  ? "续期或升级"
-                  : "Extend or upgrade"
-                : zh
-                  ? "开通专业版权限"
-                  : "Activate Pro access"}
-            </p>
-            <p className="mt-1.5 text-[12.5px] leading-relaxed text-ink-soft">
-              {access.isPro
-                ? zh
-                  ? "还有新的兑换码？在此输入。按月生效的兑换码会自动顺延当前有效期。"
-                  : "Have another code? Redeem it here. Time-based codes extend your current access."
-                : zh
-                  ? `输入你收到的兑换码即可立即生效——不限次数作答全部 ${SITTABLE_PAPERS} 套模拟卷，并解锁官方真题计时模式。`
-                  : `Enter the code you received. It applies instantly — unlimited attempts on all ${SITTABLE_PAPERS} mock papers and the ability to sit every official paper on the clock.`}
-            </p>
+          </div>
+        ) : (
+          <>
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.05fr_0.95fr]">
+              {/* Active Pro Plan */}
+              <div className="panel min-w-0 p-6">
+                <div className="flex items-center justify-between">
+                  <p className="text-[11px] tracking-[0.14em] text-ink-faint uppercase">
+                    {zh ? "当前方案" : "Current plan"}
+                  </p>
+                  <Sparkles className="h-4 w-4 text-gold" />
+                </div>
+                <p className="mt-3 font-display text-4xl font-bold text-ink">{planName}</p>
+                <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
+                  {access.plan === "LIFETIME"
+                    ? zh
+                      ? "全部功能、全部试卷，永不过期。"
+                      : "Every feature, on every paper, with no expiry."
+                    : zh
+                      ? `生效中${access.proExpiresAt ? `，有效期至 ${formatDate(access.proExpiresAt)}` : ""}${access.proDaysLeft != null ? ` · 剩余 ${access.proDaysLeft} 天` : ""}。`
+                      : `Active${access.proExpiresAt ? ` until ${formatDate(access.proExpiresAt)}` : ""}${access.proDaysLeft != null ? ` · ${access.proDaysLeft} days left` : ""}.`}
+                </p>
+                <div className="mt-6 flex flex-wrap gap-2">
+                  <Link
+                    href={trackLink("/app/mocks", track)}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-vermillion px-4 text-[12.5px] font-medium text-paper transition hover:bg-vermillion-deep"
+                  >
+                    <Play className="h-3.5 w-3.5" /> {zh ? "做一套模拟卷" : "Sit a mock"}
+                  </Link>
+                  <Link
+                    href={trackLink("/app/official", track)}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-lg border border-line-strong bg-card px-4 text-[12.5px] font-medium text-ink transition hover:border-ink/30"
+                  >
+                    <BookOpen className="h-3.5 w-3.5" /> {zh ? "官方真题" : "Official papers"}
+                  </Link>
+                </div>
+              </div>
 
-            <div className="mt-5">
-              <RedeemForm track={track} />
+              <div id="redeem" className="panel min-w-0 p-6">
+                <p className="text-[11px] font-medium tracking-[0.14em] text-ink-faint uppercase">
+                  {zh ? "兑换更多兑换码" : "Redeem another code"}
+                </p>
+                <p className="mt-2 font-display text-xl text-ink">
+                  {zh ? "续期或升级" : "Extend or upgrade"}
+                </p>
+                <p className="mt-1.5 text-[12.5px] leading-relaxed text-ink-soft">
+                  {zh
+                    ? "还有新的兑换码？在此输入。按月生效的兑换码会自动顺延当前有效期。"
+                    : "Have another code? Redeem it here. Time-based codes extend your current access."}
+                </p>
+                <div className="mt-5">
+                  <RedeemForm track={track} />
+                </div>
+              </div>
             </div>
 
-            {!access.isPro && (
-              <p className="mt-4 text-[11px] leading-relaxed text-ink-faint">
-                {zh ? (
-                  <>
-                    还没有兑换码？可在下方在线支付开通，或{" "}
-                    <Link href="/pricing" className="font-medium text-vermillion underline underline-offset-2">
-                      查看专业版权益说明
-                    </Link>
-                    。
-                  </>
-                ) : (
-                  <>
-                    Don&apos;t have a code? Pay online below or{" "}
-                    <Link href="/pricing" className="font-medium text-vermillion underline underline-offset-2">
-                      see what&apos;s included
-                    </Link>
-                    .
-                  </>
-                )}
-              </p>
-            )}
-          </div>
-        </div>
-
-        {/* EPay Checkout + Order History */}
-        <div className="mt-6">
-          <EpayCheckout
-            track={track}
-            currentPlan={access.plan}
-            proPlan={proPlan}
-            methods={paymentMethods}
-            recentOrders={recentOrders}
-          />
-        </div>
-
-        {!access.isPro && (
-          <div className="mt-6 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
-            <div className="rounded-xl border border-line bg-card p-6">
-              <p className="text-[11px] font-medium tracking-[0.14em] text-vermillion uppercase">
-                {zh ? "需要人工协助或机构对公？" : "Need manual billing or an invoice?"}
-              </p>
-              <h2 className="mt-1 font-display text-xl text-ink">
-                {zh ? "直接申请开通专业版" : "Request direct Pro activation"}
-              </h2>
-              <p className="mt-1 mb-4 text-[12.5px] leading-relaxed text-ink-soft">
-                {zh
-                  ? "填写下方信息，管理员会通过 WhatsApp 或邮箱直接向你发送可用兑换码或付款链接。"
-                  : "Submit your contact details below and our admissions desk will reach out with a voucher or invoice directly."}
-              </p>
-              <ProRequestForm
-                name={profile?.name ?? ""}
-                email={profile?.email ?? session.email}
-                whatsapp={profile?.whatsapp ?? ""}
-                country={profile?.country ?? ""}
-                zh={zh}
+            <div className="mt-6">
+              <EpayCheckout
+                track={track}
+                currentPlan={access.plan}
+                proPlan={proPlan}
+                methods={paymentMethods}
+                recentOrders={recentOrders}
               />
             </div>
-
-            <div className="rounded-xl border border-line bg-card p-6">
-              <p className="text-[12.5px] font-medium text-ink">
-                {zh ? "永远保持免费的内容" : "What stays free, always"}
-              </p>
-              <p className="mt-2 text-[12.5px] leading-relaxed text-ink-soft">
-                {zh
-                  ? `免费版不是试用版。你可以长期享有每套原创模拟卷 ${FREE_ATTEMPTS_PER_ORIGINAL} 次作答、每科练习卷 01–${FREE_SETS_PER_SUBJECT} 各 ${FREE_ATTEMPTS_PER_SET} 次作答、全部专题练习，以及所有官方真题的学习模式——无需银行卡、永不过期。专业版仅增加不限次计时模拟。`
-                  : `The free tier is not a trial. You keep ${FREE_ATTEMPTS_PER_ORIGINAL} attempts on each of the ${PAPER_STATS.originals} original mock papers, ${FREE_ATTEMPTS_PER_SET} attempts on practice sets 01–${FREE_SETS_PER_SUBJECT} of every subject, every lesson and topic drill, and the full official archive in study mode — with no card and no expiry. Pro is for unlimited timed sitting.`}
-              </p>
-              <Link
-                href="/pricing"
-                className="mt-3 inline-flex items-center gap-1 text-[12px] font-medium text-ink-soft transition hover:text-ink"
-              >
-                {zh ? "对比免费版与专业版" : "Compare Free and Pro"} <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
-            </div>
-          </div>
+          </>
         )}
       </AppBody>
     </>

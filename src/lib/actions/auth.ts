@@ -41,6 +41,7 @@ const GENERIC_AUTH_ERROR = "Email or password is incorrect.";
 
 export type AuthState = {
   error?: string;
+  notice?: string;
   step?: "code" | "reset";
   email?: string;
   devCode?: string;
@@ -51,12 +52,12 @@ type SignupPayload = {
   name: string;
   email: string;
   passwordHash: string;
-  whatsapp: string;
+  whatsapp: string | null;
   track: string | null;
   testLanguage: string;
   teachingTrack: string;
   uiLocale: string;
-  country: string;
+  country: string | null;
 };
 
 function safeNext(value: FormDataEntryValue | null, fallback = "/en/dashboard") {
@@ -95,12 +96,18 @@ export async function requestSignupOtpAction(
   if (email.length > 160 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
     return { error: "Enter a valid email address." };
   }
-  if (!isValidDial(whatsappCode)) return { error: "Select the country code for your WhatsApp number." };
-  if (!/^\d{6,14}$/.test(whatsappNumber)) {
-    return { error: "Enter your WhatsApp number (without the country code), 6–14 digits." };
+  let whatsapp: string | null = null;
+  if (whatsappNumber.length > 0) {
+    if (!isValidDial(whatsappCode)) {
+      return { error: "Select the country code for your WhatsApp number (or leave WhatsApp blank)." };
+    }
+    if (!/^\d{6,14}$/.test(whatsappNumber)) {
+      return { error: "Enter 6–14 digits for your WhatsApp number (or leave it blank)." };
+    }
+    whatsapp = `+${whatsappCode}${whatsappNumber}`;
   }
-  const whatsapp = `+${whatsappCode}${whatsappNumber}`;
-  if (!isNationality(nationality)) return { error: "Please select your nationality." };
+  const country = nationality ? (isNationality(nationality) ? nationality : null) : null;
+  if (nationality && !country) return { error: "Please select a valid nationality." };
   if (password.length < 8) return { error: "Use at least 8 characters for your password." };
   if (password.length > 200) return { error: "Password must be 200 characters or fewer." };
 
@@ -138,7 +145,7 @@ export async function requestSignupOtpAction(
     testLanguage: testLanguage === "zh" ? "zh" : "en",
     teachingTrack: testLanguage === "zh" ? "CN" : "EN",
     uiLocale: testLanguage === "zh" ? "zh" : "en",
-    country: nationality,
+    country,
   };
 
   await prisma.verificationCode.create({
@@ -154,6 +161,61 @@ export async function requestSignupOtpAction(
   const mail = await sendOtpEmail(email, code, "Verify your email.");
   if (!mail.ok) return { error: mail.error };
   return { step: "code", email, devCode: mail.devCode };
+}
+
+/** Step 1b: resend a fresh 6-digit signup code reusing the stored pending payload. */
+export async function resendSignupOtpAction(
+  _prev: AuthState,
+  formData: FormData,
+): Promise<AuthState> {
+  const email = normaliseEmail(formData.get("email"));
+  if (!email) return { error: "Missing email — please start over." };
+
+  const ip = await clientIp();
+  const limited = await rateLimit(
+    `signup:req:${ip}`,
+    OTP_REQUEST_LIMIT,
+    OTP_REQUEST_WINDOW_MS,
+  );
+  if (!limited.allowed) {
+    return { step: "code", email, error: "Too many code requests. Please wait a bit before trying again." };
+  }
+
+  const existing = await prisma.user.findUnique({ where: { email } });
+  if (existing) {
+    return { step: "code", email, notice: "If this email is eligible, a fresh 6-digit code has been sent." };
+  }
+
+  const last = await prisma.verificationCode.findFirst({
+    where: { target: email, purpose: "SIGNUP", consumedAt: null },
+    orderBy: { createdAt: "desc" },
+  });
+  if (!last || !last.payload) {
+    return { step: "code", email, error: "Your signup session expired — please start over." };
+  }
+  if (Date.now() - last.createdAt.getTime() < OTP_RESEND_COOLDOWN_MS) {
+    return { step: "code", email, error: "Please wait 60 seconds before requesting a new code." };
+  }
+
+  const code = generateOtp();
+  await prisma.verificationCode.create({
+    data: {
+      purpose: "SIGNUP",
+      target: email,
+      codeHash: hashOtp(email, code),
+      expiresAt: new Date(Date.now() + OTP_TTL_MS),
+      payload: last.payload as Prisma.InputJsonValue,
+    },
+  });
+
+  const mail = await sendOtpEmail(email, code, "Your new CSCA Master verification code.");
+  if (!mail.ok) return { step: "code", email, error: mail.error };
+  return {
+    step: "code",
+    email,
+    devCode: mail.devCode,
+    notice: "Fresh 6-digit code sent — check your inbox (and spam folder).",
+  };
 }
 
 /** Step 2: check the code, then create the approved, verified account and sign in. */

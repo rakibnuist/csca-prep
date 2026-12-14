@@ -163,68 +163,87 @@ export default function HomePage() {
 
         <div className="shell relative grid grid-cols-1 items-center gap-10 pt-10 pb-14 sm:gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:pt-16 lg:pb-20">
           <Reveal className="relative min-w-0">
-            <Eyebrow>2027 intake · CSCA student prep platform</Eyebrow>
+            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-indigo/20 bg-indigo-soft/70 px-3 py-1 text-[11px] font-semibold text-indigo">
+              <Sparkles className="h-3 w-3" />
+              <span>2025 CSC Syllabi · 2026–27 Schedule</span>
+              <span className="h-1 w-1 rounded-full bg-indigo/40" aria-hidden />
+              <span className="text-ink-soft">EN &amp; 中文 tracks</span>
+            </div>
 
             <h1 className="display-xl mt-5 text-balance text-ink">
-              Master the CSCA exam{" "}
+              Pass the CSCA{" "}
               <span className="text-gradient">
-                with real past papers &amp; timed mocks.
+                on your first sitting.
               </span>
             </h1>
 
             <Reveal delay={100} as="p" className="lead mt-5 max-w-xl text-pretty">
-              Built for international applicants: a timed test-client simulator, transcribed official
-              past papers with worked solutions, {PAPER_STATS.questions.toLocaleString()} syllabus-mapped
-              questions, and instant topic-level analytics. Free to start.
+              Practice inside an exam-accurate 60-minute test client with{" "}
+              <strong className="font-semibold text-ink">
+                {PAPER_STATS.official + PAPER_STATS.review} official past papers
+              </strong>
+              ,{" "}
+              <strong className="font-semibold text-ink">
+                {PAPER_STATS.questions.toLocaleString()} syllabus-mapped questions
+              </strong>
+              , and instant weak-topic diagnosis. Free to start — 30-second signup.
             </Reveal>
 
             <Reveal delay={180} className="mt-7 flex flex-wrap items-center gap-3">
               <Link
                 href="/sign-up"
-                className="btn-sheen group inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-vermillion px-6 text-[14px] font-semibold text-white shadow-[0_6px_20px_-6px_rgba(37,99,235,0.55)] transition hover:-translate-y-0.5 hover:bg-vermillion-deep"
+                className="btn-sheen group inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-vermillion px-6 text-[14px] font-semibold text-white shadow-[0_10px_24px_-8px_rgba(37,99,235,0.6)] transition hover:-translate-y-0.5 hover:bg-vermillion-deep"
               >
-                Start a free mock
+                Start Free Mock Test
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
                 href="/free-exam"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-line-strong bg-white px-5 text-[14px] font-semibold text-ink transition hover:border-vermillion/40 hover:bg-paper"
               >
-                Try 10-question diagnostic
+                Try 10 Questions — No Signup
               </Link>
             </Reveal>
 
             {/* Subject quick-jump strip */}
             <Reveal delay={240} className="mt-8">
-              <p className="text-[11px] font-semibold tracking-[0.1em] text-ink-faint uppercase">
-                Explore by subject
-              </p>
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-[11px] font-semibold tracking-[0.1em] text-ink-faint uppercase">
+                  Jump straight to your subject
+                </p>
+                <Link
+                  href="/question-papers"
+                  className="text-[11.5px] font-medium text-vermillion hover:underline"
+                >
+                  Official past papers →
+                </Link>
+              </div>
               <div className="mt-2.5 grid grid-cols-2 gap-2.5">
                 {[
                   {
                     name: "Mathematics",
-                    spec: "48 Q · 60m",
+                    spec: "48 Q · 60 min",
                     href: "/syllabus/math",
                     icon: Calculator,
                     badge: "bg-blue-50 text-vermillion",
                   },
                   {
                     name: "Physics",
-                    spec: "48 Q · 60m",
+                    spec: "48 Q · 60 min",
                     href: "/syllabus/phys",
                     icon: Atom,
                     badge: "bg-emerald-50 text-emerald-600",
                   },
                   {
                     name: "Chemistry",
-                    spec: "48 Q · 60m",
+                    spec: "48 Q · 60 min",
                     href: "/syllabus/chem",
                     icon: FlaskConical,
                     badge: "bg-amber-50 text-amber-600",
                   },
                   {
                     name: "Prof. Chinese",
-                    spec: "80 Q · 90m",
+                    spec: "80 Q · 90 min",
                     href: "/syllabus/ch_sci",
                     icon: Languages,
                     badge: "bg-indigo-50 text-indigo",
@@ -233,7 +252,7 @@ export default function HomePage() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="group flex items-start gap-2.5 rounded-xl border border-line bg-white p-2.5 shadow-xs transition hover:-translate-y-0.5 hover:border-vermillion/35 hover:shadow-sm"
+                    className="group flex items-start gap-2.5 rounded-xl border border-line bg-white p-3 shadow-xs transition hover:-translate-y-0.5 hover:border-vermillion/35 hover:shadow-sm"
                   >
                     <span
                       className={cn(
@@ -244,7 +263,7 @@ export default function HomePage() {
                       <item.icon className="h-4 w-4" />
                     </span>
                     <div className="min-w-0 flex-1">
-                      <p className="flex items-center justify-between gap-1 truncate text-[12px] font-semibold text-ink group-hover:text-vermillion">
+                      <p className="flex items-center justify-between gap-1 truncate text-[12.5px] font-semibold text-ink group-hover:text-vermillion">
                         <span className="truncate">{item.name}</span>
                         <ArrowUpRight className="h-3 w-3 shrink-0 opacity-0 transition group-hover:opacity-100" />
                       </p>
@@ -257,37 +276,15 @@ export default function HomePage() {
               </div>
             </Reveal>
 
-            {/* Quick student tools strip */}
-            <div className="mt-5 flex flex-wrap items-center gap-2">
-              {[
-                { label: "Official Past Papers", href: "/question-papers" },
-                { label: "Topic Practice", href: "/practice" },
-                { label: "Score Calculator", href: "/tools/score-calculator" },
-                { label: "University Requirements", href: "/requirements" },
-              ].map((tool) => (
-                <Link
-                  key={tool.href}
-                  href={tool.href}
-                  className="inline-flex items-center gap-1 rounded-full border border-line bg-paper px-3 py-1 text-[11.5px] font-medium text-ink-soft transition hover:border-vermillion/40 hover:bg-white hover:text-vermillion"
-                >
-                  {tool.label}
-                  <ArrowUpRight className="h-3 w-3 opacity-60" />
-                </Link>
-              ))}
-            </div>
-
-            <Reveal delay={280} className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-[12px] text-ink-faint">
+            <Reveal delay={280} className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-[12px] text-ink-soft">
               <span className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-jade" /> No card required
+                <Check className="h-3.5 w-3.5 text-jade" /> Free forever tier
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-jade" /> Official format · 2025 syllabus
+                <Check className="h-3.5 w-3.5 text-jade" /> 25 free full mocks
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-jade" /> {`${PAPER_STATS.questions.toLocaleString()}-question bank`}
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-jade" /> English &amp; 中文 tracks
+                <Check className="h-3.5 w-3.5 text-jade" /> No credit card needed
               </span>
             </Reveal>
           </Reveal>
@@ -1103,25 +1100,33 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="relative flex flex-col justify-between overflow-hidden rounded-2xl border-2 border-vermillion bg-gradient-to-b from-indigo-soft/45 to-white p-6 shadow-md">
+            <div className="relative flex flex-col justify-between overflow-hidden rounded-2xl border-2 border-vermillion bg-gradient-to-b from-indigo-soft/55 to-white p-6 shadow-md">
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <p className="text-[11px] font-semibold tracking-[0.14em] text-vermillion uppercase">
-                    Pro
+                    Pro · One-time payment
                   </p>
                   <span className="rounded-full bg-vermillion px-2.5 py-0.5 text-[10px] font-semibold text-white">
-                    Most popular
+                    Best value
                   </span>
                 </div>
-                <p className="mt-2 font-display text-4xl font-bold text-ink">
-                  ¥99 <span className="text-base font-normal text-ink-faint">/ intake</span>
+                <div className="mt-2 flex flex-wrap items-baseline gap-2">
+                  <p className="font-display text-4xl font-bold text-ink">
+                    ¥99 <span className="text-base font-normal text-ink-faint">/ intake</span>
+                  </p>
+                  <span className="rounded-md bg-indigo-soft px-2 py-0.5 text-[11.5px] font-semibold text-indigo">
+                    ≈ $14 USD
+                  </span>
+                </div>
+                <p className="mt-1 text-[11.5px] text-ink-soft">
+                  No subscription · Less than ¼ of one ¥450 exam retake
                 </p>
                 <ul className="mt-5 space-y-2.5 text-[13px] text-ink-soft">
                   {[
                     `Unlimited attempts on all ${SITTABLE_PAPERS} mock papers`,
-                    "Timed official & review past-paper sittings",
-                    "Personalised study plan & full attempt history",
-                    "Priority support",
+                    "Sit all 21 official & review past papers on the real 60-min clock",
+                    "Personalised weak-topic study plan & full attempt history",
+                    "14-day full refund guarantee · International payment options",
                   ].map((item) => (
                     <li key={item} className="flex gap-2">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-vermillion" /> {item}
@@ -1129,12 +1134,17 @@ export default function HomePage() {
                   ))}
                 </ul>
               </div>
-              <Link
-                href="/pricing"
-                className="mt-6 inline-flex h-11 w-full items-center justify-center gap-1.5 rounded-xl bg-vermillion text-[13px] font-semibold text-white shadow-sm transition hover:bg-vermillion-deep"
-              >
-                Get Pro <ArrowRight className="h-4 w-4" />
-              </Link>
+              <div className="mt-6 space-y-2">
+                <Link
+                  href="/pricing"
+                  className="inline-flex h-11 w-full items-center justify-center gap-1.5 rounded-xl bg-vermillion text-[13px] font-semibold text-white shadow-sm transition hover:bg-vermillion-deep"
+                >
+                  See Pro &amp; payment options <ArrowRight className="h-4 w-4" />
+                </Link>
+                <p className="text-center text-[11px] text-ink-faint">
+                  Alipay instant checkout · Worldwide Card / Bank / WhatsApp activation
+                </p>
+              </div>
             </div>
           </div>
         </div>

@@ -39,11 +39,11 @@ export function ProCta({
     <Link
       href={signedIn ? "/app/billing#checkout" : "/sign-up?next=%2Fapp%2Fbilling"}
       className={cn(
-        "inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-vermillion text-[13px] font-medium text-paper transition hover:bg-vermillion-deep",
+        "inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-vermillion text-[13.5px] font-semibold text-white shadow-sm transition hover:-translate-y-px hover:bg-vermillion-deep",
         className,
       )}
     >
-      <span className={labelClassName}>{signedIn ? "Upgrade on Billing" : "Get Pro"}</span>
+      <span className={labelClassName}>{signedIn ? "Upgrade to Pro — ¥99 (~$14)" : "Unlock Pro — ¥99 (~$14)"}</span>
       <ArrowRight className="h-4 w-4" />
     </Link>
   );

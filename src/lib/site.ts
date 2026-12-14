@@ -22,10 +22,9 @@ export const NAV_LINKS = [
   { href: "/mocks", label: "Mock tests" },
   { href: "/question-papers", label: "Official papers" },
   { href: "/syllabus", label: "Syllabus" },
-  { href: "/universities", label: "Universities" },
+  { href: "/exam-dates", label: "Exam dates" },
   { href: "/csca", label: "Exam guide" },
-  { href: "/test-day", label: "Test day" },
-  { href: "/free-exam", label: "Free mock" },
+  { href: "/pricing", label: "Pricing" },
 ] as const;
 
 export const FOOTER_LINKS = [

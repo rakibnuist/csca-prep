@@ -26,10 +26,13 @@ export default async function SignUpPage({
 
   return (
     <div>
-      <p className="eyebrow">Free account</p>
-      <h1 className="display-md mt-3">Start with one honest mock.</h1>
-      <p className="mt-2 mb-7 text-[13.5px] text-ink-soft">
-        No card. No trial countdown. Five mock papers per subject, topic drills, and full Study Q&amp;A on official papers.
+      <div className="inline-flex items-center gap-1.5 rounded-full border border-jade/30 bg-jade-soft px-3 py-1 text-[11px] font-semibold text-jade">
+        Free forever · 30-second setup · No card
+      </div>
+      <h1 className="display-md mt-3.5 text-ink">Create your free CSCA account</h1>
+      <p className="mt-2 mb-6 text-[13.5px] leading-relaxed text-ink-soft">
+        Unlock 25 full timed mocks (5 per subject), 21 official past papers in Study mode, and
+        instant topic-level diagnostics.
       </p>
 
       <SignUpForm next={next} defaultTaught={defaultTaught} />

@@ -245,10 +245,10 @@ export function ExamPreview({ className }: { className?: string }) {
                   </button>
                 </div>
                 <Link
-                  href="/free-exam"
-                  className="inline-flex items-center gap-1 text-[11.5px] font-semibold text-vermillion hover:underline"
+                  href="/sign-up"
+                  className="inline-flex items-center gap-1 rounded-lg bg-vermillion px-2.5 py-1 text-[11.5px] font-semibold text-white transition hover:bg-vermillion-deep"
                 >
-                  Try a full mock <ArrowRight className="h-3 w-3" />
+                  Unlock 25 full mocks free <ArrowRight className="h-3 w-3" />
                 </Link>
               </div>
             </div>

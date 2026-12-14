@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check, Minus, Sparkles } from "lucide-react";
+import { ArrowRight, Check, CreditCard, Globe2, Minus, ShieldCheck, Sparkles } from "lucide-react";
 import { Eyebrow, Pill, SectionHead } from "@/components/site/section";
 import { BangladeshPartnerBanner } from "@/components/site/bangladesh-partner-banner";
 import { ProCta } from "@/components/site/pro-cta";
@@ -92,120 +92,171 @@ export default function PricingPage() {
           ],
         }}
       />
-      <section className="border-b border-line">
+      <section className="border-b border-line bg-white">
         <div className="shell py-14 text-center sm:py-20">
-          <Eyebrow className="justify-center">Pricing</Eyebrow>
+          <Eyebrow className="justify-center">Simple one-time pricing</Eyebrow>
           <h1 className="display-lg mx-auto mt-4 max-w-2xl text-balance">
-            Free where it matters. Paid when you want more reps.
+            Free to practise. Pro costs less than ¼ of one exam retake.
           </h1>
           <p className="lead mx-auto mt-5 max-w-xl">
-            The exam fee is CNY 450–700. A preparation course should not cost more than the exam
-            unless it genuinely changes the outcome.
+            One official CSCA sitting costs CNY 450–700. Pro is a single{" "}
+            <strong className="font-semibold text-ink">¥99 (≈ $14 USD)</strong> payment for your
+            entire admission cycle — no monthly subscription, 14-day full refund.
           </p>
         </div>
       </section>
 
       <section className="shell py-12">
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_1fr_0.9fr]">
-          <div className="panel p-6">
-            <div className="flex items-center justify-between">
-              <p className="text-[11px] tracking-[0.14em] text-ink-faint uppercase">Free</p>
-              <Pill>Forever</Pill>
-            </div>
-            <p className="mt-3 font-display text-4xl text-ink">
-              ¥0
-            </p>
-            <p className="mt-1 text-[12px] text-ink-soft">No card. No trial timer.</p>
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_1.08fr_0.92fr] lg:items-stretch">
+          <div className="panel flex flex-col justify-between p-6">
+            <div>
+              <div className="flex items-center justify-between">
+                <p className="text-[11px] font-semibold tracking-[0.14em] text-ink-faint uppercase">Free</p>
+                <Pill>Forever</Pill>
+              </div>
+              <p className="mt-3 font-display text-4xl font-bold text-ink">
+                ¥0 <span className="text-base font-normal text-ink-faint">/ $0</span>
+              </p>
+              <p className="mt-1 text-[12px] text-ink-soft">No card. No trial timer. 30-second signup.</p>
 
-            <ul className="mt-5 space-y-2 text-[12.5px] text-ink-soft">
-              {[
-                "2 attempts on each of the 5 original mock papers",
-                "2 attempts on practice sets 01–04 of every subject (5 free mocks/subject)",
-                "All 21 official & review papers — study mode, free",
-                "All 54 concept lessons and every topic drill",
-                "Smart review queue",
-                "Score, percentile estimate and topic breakdown",
-                "Syllabus, exam dates, requirements and scholarships guides",
-              ].map((item) => (
-                <li key={item} className="flex gap-2">
-                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" /> {item}
-                </li>
-              ))}
-            </ul>
+              <ul className="mt-5 space-y-2.5 text-[12.5px] text-ink-soft">
+                {[
+                  "2 attempts on each of the 5 original mock papers",
+                  "2 attempts on practice sets 01–04 of every subject (5 free mocks/subject)",
+                  "All 21 official & review papers — study mode, free",
+                  "All 54 concept lessons and every topic drill",
+                  "Smart review queue",
+                  "Score, percentile estimate and topic breakdown",
+                  "Syllabus, exam dates, requirements and scholarships guides",
+                ].map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" /> {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
 
             <Link
               href="/sign-up"
-              className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-lg bg-ink text-[13px] font-medium text-paper"
+              className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-xl bg-ink text-[13px] font-semibold text-paper transition hover:bg-ink/85"
             >
               Create free account
             </Link>
           </div>
 
-          <div className="panel relative overflow-hidden border-vermillion/30 p-6">
-            <div className="flex items-center justify-between">
-              <p className="text-[11px] tracking-[0.14em] text-ink-faint uppercase">Pro</p>
-              <Sparkles className="h-4 w-4 text-gold" />
+          <div className="relative flex flex-col justify-between overflow-hidden rounded-2xl border-2 border-vermillion bg-gradient-to-b from-indigo-soft/60 via-white to-white p-6 shadow-[var(--shadow-lift)]">
+            <div>
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-[11px] font-semibold tracking-[0.14em] text-vermillion uppercase">
+                  Pro · One-time payment
+                </p>
+                <span className="inline-flex items-center gap-1 rounded-full bg-vermillion px-2.5 py-0.5 text-[10.5px] font-semibold text-white">
+                  <Sparkles className="h-3 w-3" /> Recommended
+                </span>
+              </div>
+              <div className="mt-3 flex flex-wrap items-baseline gap-2.5">
+                <p className="font-display text-4xl font-bold text-ink">
+                  ¥99 <span className="text-base font-normal text-ink-faint">/ intake</span>
+                </p>
+                <span className="rounded-md bg-indigo-soft px-2 py-0.5 text-[12px] font-semibold text-indigo">
+                  ≈ $14 USD
+                </span>
+              </div>
+              <p className="mt-1 text-[12px] text-ink-soft">
+                12 months access · One payment · Never auto-renews.
+              </p>
+
+              <ul className="mt-5 space-y-2.5 text-[12.5px] text-ink">
+                {[
+                  `Unlimited timed attempts on all ${SITTABLE_PAPERS} mock papers`,
+                  "Sit all 21 official past papers & review sets on the 60-min clock",
+                  "Scored against the published key with full topic diagnosis",
+                  "Personalised study plan built around your weakest topics",
+                  "Full attempt history beyond your last 10 papers",
+                  "Priority support · 14-day no-questions refund",
+                ].map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-vermillion" /> {item}
+                  </li>
+                ))}
+              </ul>
             </div>
-            <p className="mt-3 font-display text-4xl text-ink">
-              ¥99 <span className="text-base text-ink-faint">/ intake</span>
-            </p>
-            <p className="mt-1 text-[12px] text-ink-soft">One payment per admission cycle.</p>
 
-            <ul className="mt-5 space-y-2 text-[12.5px] text-ink-soft">
-              {[
-                `Unlimited attempts on all ${SITTABLE_PAPERS} mock papers`,
-                "Sit the official past papers on the clock, scored against the published key",
-                "Unlimited attempts on every official paper and review set",
-                "Personalised study plan generated from your weak topics",
-                "Full attempt history beyond your most recent 10 papers",
-                "Priority support",
-              ].map((item) => (
-                <li key={item} className="flex gap-2">
-                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" /> {item}
-                </li>
-              ))}
-            </ul>
-
-            <ProCta className="mt-6" />
-            <p className="mt-3 text-center text-[11px] leading-relaxed text-ink-soft">
-              Pay instantly online on the Billing page (Alipay / EPay), or redeem an activation
-              code if you already have one.
-            </p>
+            <div className="mt-6">
+              <ProCta />
+              <p className="mt-3 text-center text-[11px] leading-relaxed text-ink-soft">
+                Instant online pay (Alipay CNY) or worldwide payment via Visa / Mastercard / local
+                transfer on the Billing page.
+              </p>
+            </div>
           </div>
 
-          <div className="panel p-6">
-            <div className="flex items-center justify-between">
-              <p className="text-[11px] tracking-[0.14em] text-ink-faint uppercase">Institute</p>
-              <Pill tone="jade">Per seat</Pill>
-            </div>
-            <p className="mt-3 font-display text-4xl text-ink">
-              Custom <span className="text-base text-ink-faint">/ cohort</span>
-            </p>
-            <p className="mt-1 text-[12px] text-ink-soft">
-              For schools, consultancies and university international offices.
-            </p>
+          <div className="panel flex flex-col justify-between p-6">
+            <div>
+              <div className="flex items-center justify-between">
+                <p className="text-[11px] font-semibold tracking-[0.14em] text-ink-faint uppercase">Institute</p>
+                <Pill tone="jade">Per seat</Pill>
+              </div>
+              <p className="mt-3 font-display text-4xl font-bold text-ink">
+                Custom <span className="text-base font-normal text-ink-faint">/ cohort</span>
+              </p>
+              <p className="mt-1 text-[12px] text-ink-soft">
+                For schools, consultancies and university international offices.
+              </p>
 
-            <ul className="mt-5 space-y-2 text-[12.5px] text-ink-soft">
-              {[
-                "Pro for every seat in the cohort",
-                "Bulk activation codes — students redeem directly on Billing",
-                "One invoice or purchase order — no per-student checkout",
-                "Shared onboarding links for both English and Chinese tracks",
-                "Direct email coordination and priority student support",
-              ].map((item) => (
-                <li key={item} className="flex gap-2">
-                  <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" /> {item}
-                </li>
-              ))}
-            </ul>
+              <ul className="mt-5 space-y-2.5 text-[12.5px] text-ink-soft">
+                {[
+                  "Pro for every seat in the cohort",
+                  "Bulk activation codes — students redeem directly on Billing",
+                  "One invoice or purchase order — no per-student checkout",
+                  "Shared onboarding links for both English and Chinese tracks",
+                  "Direct email coordination and priority student support",
+                ].map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-jade" /> {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
 
             <Link
               href="/contact"
-              className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-lg bg-ink text-[13px] font-medium text-paper transition hover:bg-ink/85"
+              className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-xl bg-ink text-[13px] font-semibold text-paper transition hover:bg-ink/85"
             >
               Request a quote
             </Link>
           </div>
+        </div>
+
+        {/* Payment & guarantee trust bar */}
+        <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {[
+            {
+              icon: CreditCard,
+              title: "One-time payment — zero auto-renewal",
+              body: "Pay ¥99 (~$14 USD) once for the full 12-month admission cycle. If you defer your intake, we extend it free.",
+            },
+            {
+              icon: Globe2,
+              title: "Built for international students",
+              body: "Instant Alipay checkout inside Billing, plus direct international payment options (card, local transfer, voucher) if you don’t have Alipay.",
+            },
+            {
+              icon: ShieldCheck,
+              title: "14-day full refund guarantee",
+              body: "If Pro doesn’t help your preparation — even after sitting papers — email support within 14 days for a full refund.",
+            },
+          ].map((item) => (
+            <div key={item.title} className="flex items-start gap-3 rounded-xl border border-line bg-card p-4">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-indigo-soft text-vermillion">
+                <item.icon className="h-4 w-4" />
+              </span>
+              <div className="min-w-0">
+                <p className="text-[12.5px] font-semibold text-ink">{item.title}</p>
+                <p className="mt-0.5 text-[11.5px] leading-relaxed text-ink-soft">{item.body}</p>
+              </div>
+            </div>
+          ))}
         </div>
 
         <BangladeshPartnerBanner />
